@@ -4,402 +4,630 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DroidApks | Premium Android Solutions</title>
+    <title>DroidApks | Native Android Studio & Spatial Apps</title>
     <meta name="description"
-        content="DroidApks provides premium Android application development and curated mobile experiences for businesses.">
+        content="DroidApks engineers and publishes high-performance native Android utilities, creative vector tools, and arcade games using Kotlin, Flutter, and Flame Engine.">
     <link rel="icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Modern Editorial Typography: Syne & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Cache-busted Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=spatial-2.1">
 </head>
 
 <body>
 
-    <header class="hero-section">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">Next-Gen Android Experiences</div>
-                <h1 class="hero-title">Premium <span class="gradient-text">Android Solutions</span></h1>
-                <p class="hero-description">We design, build, and publish high-performance, immersive native Android
-                    applications. Explore our curated selection of high-quality mobile tools and arcade games.</p>
-                <div class="hero-actions">
-                    <a href="#our-work" class="hero-btn primary">Explore Featured Apps</a>
-                    <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank"
-                        class="hero-btn secondary">Play Store Developer Page</a>
+    <!-- Glass Header Navigation -->
+    <header class="glass-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-link" aria-label="DroidApks Home">
+                <div class="brand-logo-frame">
+                    <img src="assets/images/logo.png" alt="DroidApks Logo">
                 </div>
-            </div>
-            <div class="hero-visual">
-                <div class="scene-3d" id="scene-3d">
+                <span class="brand-name">Droid<span>Apks</span></span>
+            </a>
 
-                    <!-- Central Axis Logo -->
-                    <div class="central-logo-wrapper">
-                        <img src="assets/images/logo.png" alt="DroidApks Cover Logo" class="central-logo">
-                    </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#spatial-orbit">Spatial Galaxy</a></li>
+                    <li><a href="#apps-catalog">Releases</a></li>
+                    <li><a href="#engineering">Technology</a></li>
+                    <li><a href="#contact">Studio Inquiries</a></li>
+                </ul>
+            </nav>
 
-                    <!-- Orbiting Icons Container -->
-                    <div class="orbit-icons-container">
-                        <a href="details.html?app=Flying%20Bird" class="orbit-icon" data-name="Flying Bird">
-                            <img src="assets/images/apps/Flying%20Bird.png" alt="Flying Bird">
-                        </a>
-                        <a href="details.html?app=Save%20Shared%20Files" class="orbit-icon"
-                            data-name="Save Shared Files">
-                            <img src="assets/images/apps/Save%20Shared%20Files.png" alt="Save Shared Files">
-                        </a>
-                        <a href="details.html?app=Droid%20Download%20Manager" class="orbit-icon" data-name="DDM">
-                            <img src="assets/images/apps/DDM.png" alt="DDM">
-                        </a>
-                        <a href="details.html?app=Whiteboard%20Pro" class="orbit-icon" data-name="Whiteboard Pro">
-                            <img src="assets/images/apps/Whiteboard%20Pro.jpg" alt="Whiteboard Pro">
-                        </a>
-                        <a href="details.html?app=Shapes%20Master" class="orbit-icon" data-name="Shapes Master">
-                            <img src="assets/images/apps/Shapes%20Master.png" alt="Shapes Master">
-                        </a>
-                        <a href="details.html?app=9%20Tiles%20Runner" class="orbit-icon" data-name="9 Tiles Runner">
-                            <img src="assets/images/apps/9%20Tiles%20Runner.png" alt="9 Tiles Runner">
-                        </a>
-                        <a href="details.html?app=My%20Finance" class="orbit-icon" data-name="My Finance">
-                            <img src="assets/images/apps/My%20Finance.png" alt="My Finance">
-                        </a>
-                    </div>
-                </div>
+            <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+                <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank"
+                    rel="noopener noreferrer" class="btn-play-store" aria-label="Google Play Store Developer Profile">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                    </svg>
+                    Google Play
+                </a>
+
+                <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
     </header>
 
     <main>
-        <section id="tech-stack">
-            <div class="tech-container">
-                <h2 class="tech-title">Technology Stack</h2>
-                <p class="tech-subtitle">The powerful tools and frameworks we use to build premium solutions.</p>
-                <div class="tech-grid">
-                    <div class="tech-card" id="tech-flutter">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <img src="assets/images/techs/flutter.svg" alt="Flutter" class="tech-icon">
+        <!-- Hero: 3D Spatial App Galaxy -->
+        <section id="spatial-orbit" class="spatial-hero">
+            <div class="hero-editorial">
+                <h1 class="hero-headline">
+                    Engineering Next-Gen <span class="text-gradient">Native Android</span> Experiences
+                </h1>
+                <p class="hero-subline">
+                    We craft fluid arcade games, system utilities, and creative vector tools with Kotlin & Flutter. Explore our live spatial galaxy or browse published apps below.
+                </p>
+            </div>
+
+            <!-- WebGL Three.js Viewport -->
+            <div class="galaxy-viewport" id="galaxy-viewport">
+                <div id="galaxy-canvas-container"></div>
+            </div>
+        </section>
+
+        <!-- Discovery Floor: Published Apps Catalog -->
+        <section id="apps-catalog" class="discovery-section">
+            <div class="discovery-container">
+                <div class="section-editorial-head">
+                    <span class="section-kicker">Releases & Catalog</span>
+                    <h2 class="section-h2">Published Applications</h2>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="filter-bar">
+                    <button class="filter-pill-btn active" data-filter="all">All Releases (11)</button>
+                    <button class="filter-pill-btn" data-filter="Arcade Game">Arcade Games (4)</button>
+                    <button class="filter-pill-btn" data-filter="Tools & Productivity">Utilities & Tools (5)</button>
+                    <button class="filter-pill-btn" data-filter="Productivity & Art">Vector & Art (1)</button>
+                    <button class="filter-pill-btn" data-filter="Tools & Finance">Finance (1)</button>
+                </div>
+
+                <!-- Apps Cards -->
+                <div class="spatial-apps-grid">
+
+                    <!-- App 1: Flying Bird -->
+                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #10B981;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/Flying%20Bird.png" alt="Flying Bird" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Arcade Game</span>
+                                    <h3 class="app-card-title">Flying Bird</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Modern tap-to-fly arcade challenge. Master precision flight paths, avoid dynamic barriers, and collect strategic magnet and ghost upgrades.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Flame Engine</span>
+                                <span class="card-tag">Flutter</span>
+                                <span class="card-tag">2D Physics</span>
+                            </div>
                         </div>
-                        <h3 class="tech-card-title">Flutter</h3>
-                        <p class="tech-card-desc">High-performance framework for building beautiful, natively compiled
-                            apps from a single codebase.</p>
-                        <div class="tech-card-glow" style="background: #47c5fb"></div>
-                    </div>
-                    <div class="tech-card" id="tech-flutterflow">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <img src="assets/images/techs/flutterFlow.png" alt="FlutterFlow" class="tech-icon">
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Flying Bird">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.flayingbird&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
                         </div>
-                        <h3 class="tech-card-title">FlutterFlow</h3>
-                        <p class="tech-card-desc">Visual app builder for developing responsive Flutter applications
-                            rapidly with custom actions and native deployments.</p>
-                        <div class="tech-card-glow" style="background: #4b39ef"></div>
-                    </div>
-                    <div class="tech-card" id="tech-kotlin">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <img src="assets/images/techs/kotlin.svg" alt="Kotlin" class="tech-icon">
+                    </article>
+
+                    <!-- App 2: 9 Tiles Runner -->
+                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #F43F5E;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/9%20Tiles%20Runner.png" alt="9 Tiles Runner" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Arcade Game</span>
+                                    <h3 class="app-card-title">9 Tiles Runner</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Minimalist endless runner set in a high-speed cosmic void. Navigate a dynamic 3x3 grid matrix with lightning-fast reflex swipe transitions.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Flame Engine</span>
+                                <span class="card-tag">Flutter</span>
+                                <span class="card-tag">Reflex Loop</span>
+                            </div>
                         </div>
-                        <h3 class="tech-card-title">Kotlin</h3>
-                        <p class="tech-card-desc">Modern, expressive, and type-safe programming language designed for
-                            building robust, native Android applications.</p>
-                        <div class="tech-card-glow" style="background: #7f52ff"></div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="9 Tiles Runner">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.ninetilesrunner&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 3: Shapes Master -->
+                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #F59E0B;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/Shapes%20Master.png" alt="Shapes Master" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Arcade Game</span>
+                                    <h3 class="app-card-title">Shapes Master</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Ultimate neon block puzzle challenge. Exercise spatial awareness to rotate and snap complex geometric pieces precisely into progressive boards.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Flame Engine</span>
+                                <span class="card-tag">Flutter</span>
+                                <span class="card-tag">Geometry Logic</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Shapes Master">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.shapesmaster&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 4: Droid Download Manager -->
+                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #3B82F6;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/DDM.png" alt="Droid Download Manager" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Tools & Productivity</span>
+                                    <h3 class="app-card-title">Droid Download Manager</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                High-speed multi-threaded background download manager for Android with smart pause-resume, network scheduling, and file organizing.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Kotlin</span>
+                                <span class="card-tag">Android SDK</span>
+                                <span class="card-tag">Multi-Thread</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Droid Download Manager">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.ddm&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 5: Save Shared Files -->
+                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #0EA5E9;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/Save%20Shared%20Files.png" alt="Save Shared Files" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Tools & Productivity</span>
+                                    <h3 class="app-card-title">Save Shared Files</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Never lose shared content again. Direct Android intent receiver to catch incoming shared documents, images, and APKs straight into custom storage folders.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Kotlin</span>
+                                <span class="card-tag">Storage Framework</span>
+                                <span class="card-tag">SAF</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Save Shared Files">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.savefiles&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 6: Whiteboard Pro -->
+                    <article class="spatial-app-card" data-category="Productivity & Art" style="--app-card-accent: #8B5CF6;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/Whiteboard%20Pro.jpg" alt="Whiteboard Pro" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Productivity & Art</span>
+                                    <h3 class="app-card-title">Whiteboard Pro</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Digital canvas for teachers, students, and engineers. Draw ideas with vector shapes, multi-layer canvas support, and stylus pressure sensitivity.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Kotlin</span>
+                                <span class="card-tag">Vector Canvas</span>
+                                <span class="card-tag">Stylus API</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Whiteboard Pro">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.joory.whiteboardapp&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 7: My Finance -->
+                    <article class="spatial-app-card" data-category="Tools & Finance" style="--app-card-accent: #6366F1;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/My%20Finance.png" alt="My Finance" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Tools & Finance</span>
+                                    <h3 class="app-card-title">My Finance</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Simple and intuitive personal expense and deposit tracker. Record all financial transactions, organize budget limits, and audit spending health effortlessly.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Flutter</span>
+                                <span class="card-tag">Data Visualizer</span>
+                                <span class="card-tag">Offline DB</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="My Finance">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.joory.myfinance&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 8: LaTorrent -->
+                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #06B6D4;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/LaTorrent.png" alt="LaTorrent" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Tools & Productivity</span>
+                                    <h3 class="app-card-title">LaTorrent</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                High-speed peer-to-peer (P2P) torrent downloader and magnet client. Download large files and media with zero throttling and no file size limits.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Kotlin</span>
+                                <span class="card-tag">P2P Engine</span>
+                                <span class="card-tag">Magnet Protocol</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="LaTorrent">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.latorrent&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 9: All PDF Tools -->
+                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #EF4444;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/All%20PDF%20Tools.png" alt="All PDF Tools" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Tools & Productivity</span>
+                                    <h3 class="app-card-title">All PDF Tools</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Complete on-device PDF management suite. Split, merge, compress, rotate, reorder, and watermark PDF documents securely.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Kotlin</span>
+                                <span class="card-tag">PDF Engine</span>
+                                <span class="card-tag">Android SAF</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="All PDF Tools">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.kurdim.allpdftools&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 10: Verba -->
+                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #8B5CF6;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/Verba.png" alt="Verba" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Tools & Productivity</span>
+                                    <h3 class="app-card-title">Verba</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Comprehensive language mastery system. Learn vocabulary, practical conversational phrases, and grammar through topic-based offline lessons.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Flutter</span>
+                                <span class="card-tag">Language Engine</span>
+                                <span class="card-tag">SQLite</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Verba">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.kurdim.android.verba&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- App 11: Tile Match Puzzle -->
+                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #F59E0B;">
+                        <div>
+                            <div class="app-card-header">
+                                <img src="assets/images/apps/Tile%20Match%20Puzzle.png" alt="Tile Match Puzzle" class="app-card-icon-box">
+                                <div class="app-card-headings">
+                                    <span class="app-card-category">Arcade Game</span>
+                                    <h3 class="app-card-title">Tile Match Puzzle</h3>
+                                </div>
+                            </div>
+                            <p class="app-card-body">
+                                Fast-paced match-3 tile challenge. Clear the board before the countdown expires with quick reflexes, matching logic, and spatial combos.
+                            </p>
+                            <div class="app-card-tags">
+                                <span class="card-tag">Flutter</span>
+                                <span class="card-tag">Flame Engine</span>
+                                <span class="card-tag">Grid Logic</span>
+                            </div>
+                        </div>
+                        <div class="app-card-actions">
+                            <button class="btn-inspect-drawer" data-app-name="Tile Match Puzzle">Inspect Specs</button>
+                            <a href="https://play.google.com/store/apps/details?id=com.kurdim.tilepuzzle&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Matrix Section -->
+        <section id="engineering" class="matrix-section">
+            <div class="discovery-container">
+                <div class="section-editorial-head">
+                    <span class="section-kicker">Architecture</span>
+                    <h2 class="section-h2">Engineering Matrix</h2>
+                </div>
+
+                <div class="matrix-grid">
+                    <div class="matrix-card">
+                        <div class="matrix-icon-box">
+                            <img src="assets/images/techs/kotlin.svg" alt="Kotlin">
+                        </div>
+                        <h3 class="matrix-title">Kotlin</h3>
+                        <p class="matrix-desc">Low-level Android SDK integrations, background tasks, and SAF file systems.</p>
                     </div>
-                    <div class="tech-card" id="tech-flame">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="tech-icon">
+
+                    <div class="matrix-card">
+                        <div class="matrix-icon-box">
+                            <img src="assets/images/techs/flutter.svg" alt="Flutter">
+                        </div>
+                        <h3 class="matrix-title">Flutter</h3>
+                        <p class="matrix-desc">Natively compiled UI framework for building fluid, 60fps responsive interfaces across Android screen sizes.</p>
+                    </div>
+
+                    <div class="matrix-card">
+                        <div class="matrix-icon-box">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <defs>
                                     <linearGradient id="flame-grad" x1="0%" y1="100%" x2="100%" y2="0%">
                                         <stop offset="0%" stop-color="#ff5722" />
-                                        <stop offset="60%" stop-color="#ff9800" />
-                                        <stop offset="100%" stop-color="#ffeb3b" />
+                                        <stop offset="100%" stop-color="#ff9800" />
                                     </linearGradient>
                                 </defs>
-                                <title>Flame Engine</title>
-                                <path
-                                    d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"
-                                    fill="url(#flame-grad)" />
+                                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" fill="url(#flame-grad)" />
                             </svg>
                         </div>
-                        <h3 class="tech-card-title">Flame Engine</h3>
-                        <p class="tech-card-desc">High-performance 2D game engine built on Flutter, powering immersive,
-                            dynamic arcade gameplay.</p>
-                        <div class="tech-card-glow" style="background: #ff5722"></div>
+                        <h3 class="matrix-title">Flame Engine</h3>
+                        <p class="matrix-desc">High-performance 2D game engine powering collision physics, sprite animations, and arcade loops.</p>
                     </div>
-                    <div class="tech-card" id="tech-supabase">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <img src="assets/images/techs/supabase.svg" alt="Supabase" class="tech-icon">
+
+                    <div class="matrix-card">
+                        <div class="matrix-icon-box">
+                            <img src="assets/images/techs/supabase.svg" alt="Supabase">
                         </div>
-                        <h3 class="tech-card-title">Supabase</h3>
-                        <p class="tech-card-desc">Open-source Firebase alternative featuring a real-time Postgres
-                            database, instant APIs, and edge functions.</p>
-                        <div class="tech-card-glow" style="background: #3ecf8e"></div>
+                        <h3 class="matrix-title">Supabase</h3>
+                        <p class="matrix-desc">Real-time database and edge API layer providing instantaneous synchronization and storage.</p>
                     </div>
-                    <div class="tech-card" id="tech-firebase">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <img src="assets/images/techs/firebase.svg" alt="Firebase" class="tech-icon">
+
+                    <div class="matrix-card">
+                        <div class="matrix-icon-box">
+                            <img src="assets/images/techs/firebase.svg" alt="Firebase">
                         </div>
-                        <h3 class="tech-card-title">Firebase</h3>
-                        <p class="tech-card-desc">Google's comprehensive app development platform offering scalable
-                            cloud hosting, authentication, and database solutions.</p>
-                        <div class="tech-card-glow" style="background: #ffa000"></div>
+                        <h3 class="matrix-title">Firebase</h3>
+                        <p class="matrix-desc">Cloud infrastructure backing app analytics, crash diagnostic monitoring, and real-time remote configuration.</p>
                     </div>
-                    <div class="tech-card" id="tech-git">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="tech-icon">
-                                <defs>
-                                    <linearGradient id="git-grad" x1="0%" y1="100%" x2="100%" y2="0%">
-                                        <stop offset="0%" stop-color="#f05032" />
-                                        <stop offset="100%" stop-color="#ff7a59" />
-                                    </linearGradient>
-                                </defs>
-                                <title>Git</title>
-                                <path
-                                    d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"
-                                    fill="url(#git-grad)" />
-                            </svg>
+
+                    <div class="matrix-card">
+                        <div class="matrix-icon-box">
+                            <img src="assets/images/techs/flutterFlow.png" alt="FlutterFlow">
                         </div>
-                        <h3 class="tech-card-title">Git</h3>
-                        <p class="tech-card-desc">Advanced version control enabling seamless collaboration, safe code
-                            integration, and deployment.</p>
-                        <div class="tech-card-glow" style="background: #f05032"></div>
-                    </div>
-                    <div class="tech-card" id="tech-ai">
-                        <div class="tech-card-glass"></div>
-                        <div class="tech-icon-wrapper">
-                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="tech-icon">
-                                <defs>
-                                    <linearGradient id="ai-grad" x1="0%" y1="100%" x2="100%" y2="0%">
-                                        <stop offset="0%" stop-color="#6366f1" />
-                                        <stop offset="60%" stop-color="#a855f7" />
-                                        <stop offset="100%" stop-color="#ec4899" />
-                                    </linearGradient>
-                                </defs>
-                                <title>Artificial Intelligence</title>
-                                <path
-                                    d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"
-                                    fill="url(#ai-grad)" opacity="0.85" />
-                                <path
-                                    d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"
-                                    fill="url(#ai-grad)" opacity="0.85" />
-                                <path d="M15 13a4.5 4.5 0 0 0-3-4" stroke="#ffffff" stroke-width="1.2"
-                                    stroke-linecap="round" fill="none" />
-                                <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" stroke="#ffffff" stroke-width="1.2"
-                                    stroke-linecap="round" fill="none" />
-                                <path d="M9 18a3 3 0 0 0 3-3v-4" stroke="#ffffff" stroke-width="1.2"
-                                    stroke-linecap="round" fill="none" />
-                            </svg>
-                        </div>
-                        <h3 class="tech-card-title">Artificial Intelligence</h3>
-                        <p class="tech-card-desc">Leveraging neural models, cognitive automation, and smart agents to
-                            enrich core app experiences.</p>
-                        <div class="tech-card-glow" style="background: #8b5cf6"></div>
+                        <h3 class="matrix-title">FlutterFlow</h3>
+                        <p class="matrix-desc">Rapid visual application builder enabling accelerated prototyping and custom action deployment.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="our-work">
-            <div class="work-container">
-                <h2 class="work-title">Our Featured Apps</h2>
-                <p class="work-subtitle">Discover our published applications on the Google Play Store.</p>
-                <div class="work-grid">
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/Flying%20Bird.png" alt="Flying Bird" class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Arcade Game</span>
-                            <h3 class="work-card-title">Flying Bird</h3>
-                            <p class="work-card-desc">Start the ultimate arcade journey with Flying Bird! Control flight
-                                paths, avoid obstacles, and collect powerful skill upgrades like Magnet and Ghost.</p>
-                            <a href="details.html?app=Flying%20Bird" class="work-btn">View Details & Download</a>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/My%20Finance.png" alt="My Finance" class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Tools & Finance</span>
-                            <h3 class="work-card-title">My Finance</h3>
-                            <p class="work-card-desc">Complete financial management tool to track your daily income,
-                                expenses, and manage your budget with intuitive interactive charts and visual reports.
-                            </p>
-                            <a href="details.html?app=My%20Finance" class="work-btn">View Details & Download</a>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/9%20Tiles%20Runner.png" alt="9 Tiles Runner" class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Arcade Game</span>
-                            <h3 class="work-card-title">9 Tiles Runner</h3>
-                            <p class="work-card-desc">A minimalist, fast-paced arcade game where you navigate a 3x3 tile
-                                grid. Test your reflexes by sliding between tiles, avoiding obstacles, and scoring
-                                points.</p>
-                            <a href="details.html?app=9%20Tiles%20Runner" class="work-btn">View Details & Download</a>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/DDM.png" alt="Droid Download Manager" class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Tools & Productivity</span>
-                            <h3 class="work-card-title">Droid Download Manager</h3>
-                            <p class="work-card-desc">Fast, secure, and reliable download manager for Android devices.
-                                Features a built-in download accelerator, multi-thread loading, and file browser.</p>
-                            <a href="details.html?app=Droid%20Download%20Manager" class="work-btn">View Details &
-                                Download</a>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/Save%20Shared%20Files.png" alt="Save Shared Files"
-                                class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Tools & Productivity</span>
-                            <h3 class="work-card-title">Save Shared Files</h3>
-                            <p class="work-card-desc">Easily preview and save shared files to your local storage in one
-                                place. Access and manage your documents, images, and downloads with an intuitive
-                                manager.</p>
-                            <a href="details.html?app=Save%20Shared%20Files" class="work-btn">View Details &
-                                Download</a>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/Whiteboard%20Pro.jpg" alt="Whiteboard Pro" class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Productivity & Art</span>
-                            <h3 class="work-card-title">Whiteboard Pro</h3>
-                            <p class="work-card-desc">Draw ideas on a pro whiteboard with shapes, text, and layers.
-                                Sketch diagrams, take notes, and collaborate using standard drawing features.</p>
-                            <a href="details.html?app=Whiteboard%20Pro" class="work-btn">View Details & Download</a>
-                        </div>
-                    </div>
-                    <div class="work-card">
-                        <div class="work-image-wrapper"
-                            style="display: flex; justify-content: center; align-items: center; background: rgba(240, 244, 255, 0.5);">
-                            <img src="assets/images/apps/Shapes%20Master.png" alt="Shapes Master" class="work-image"
-                                style="width: 120px; height: 120px; object-fit: contain; border-radius: 24px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
-                        </div>
-                        <div class="work-content">
-                            <span class="work-category">Puzzle Game</span>
-                            <h3 class="work-card-title">Shapes Master</h3>
-                            <p class="work-card-desc">A smart puzzle game where you draw shapes precisely to fill grids
-                                and solve challenging geometry tasks. Test your spatial reasoning and brainpower.</p>
-                            <a href="details.html?app=Shapes%20Master" class="work-btn">View Details & Download</a>
-                        </div>
-                    </div>
-                </div>
-                <div style="margin-top: 50px;">
-                    <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank"
-                        class="work-btn"
-                        style="background: transparent; border: 1px solid var(--primary); color: var(--primary); box-shadow: none;">View
-                        All Apps on Google Play</a>
-                </div>
-            </div>
-        </section>
+        <!-- Studio Direct Comms (Contact) -->
+        <section id="contact" class="comms-section">
+            <div class="comms-container">
+                <div>
+                    <span class="section-kicker">Direct Connection</span>
+                    <h2 class="section-h2" style="margin-bottom: 18px;">Studio Inquiries</h2>
+                    <p class="hero-subline" style="margin: 0 0 32px 0;">
+                        Submit feedback, report an issue, or propose a collaboration directly with DroidApks developers.
+                    </p>
 
-        <section id="contact" class="contact-section">
-            <div class="contact-container">
-                <h2 class="contact-title">Let's Connect</h2>
-                <p class="contact-subtitle">Have a question or want to collaborate? Drop us a message.</p>
-                <form class="contact-form" action="#" method="POST">
-                    <div class="form-group">
-                        <label class="form-label" for="contact-name">Name</label>
-                        <input type="text" id="contact-name" class="form-input" placeholder="Your Name" required>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div style="display: flex; align-items: center; gap: 14px;">
+                            <div style="width: 42px; height: 42px; border-radius: 10px; background: rgba(16, 185, 129, 0.1); border: 1px solid var(--border-emerald); display: flex; align-items: center; justify-content: center; color: var(--accent-emerald);">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">EMAIL SUPPORT</div>
+                                <a href="mailto:support@droidapks.com" style="font-weight: 600; color: var(--text-primary);">support@droidapks.com</a>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 14px;">
+                            <div style="width: 42px; height: 42px; border-radius: 10px; background: rgba(99, 102, 241, 0.1); border: 1px solid var(--border-glass); display: flex; align-items: center; justify-content: center; color: var(--accent-indigo);">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">PLAY STORE PROFILE</div>
+                                <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer" style="font-weight: 600; color: var(--text-primary);">DroidApks Developer Page</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label class="form-label" for="contact-email">Email</label>
-                        <input type="email" id="contact-email" class="form-input" placeholder="your@email.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label" for="contact-message">Message</label>
-                        <textarea id="contact-message" class="form-input" placeholder="Tell us about your project..."
-                            required></textarea>
-                    </div>
-                    <button type="submit" class="contact-btn">Send Message</button>
-                </form>
+                </div>
+
+                <!-- Comms Form -->
+                <div class="comms-card-form">
+                    <form id="studio-comms-form">
+                        <div class="form-group">
+                            <label class="form-label" for="comms-name">Your Name</label>
+                            <input type="text" id="comms-name" class="form-input" placeholder="e.g. Liam Taylor" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="comms-email">Email Address</label>
+                            <input type="email" id="comms-email" class="form-input" placeholder="you@domain.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="comms-message">Message</label>
+                            <textarea id="comms-message" class="form-input" placeholder="Tell us about your project or inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-comms-send">Send Message</button>
+                    </form>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-container">
-            <div class="footer-col">
-                <img src="assets/images/logo.png" alt="DroidApks Logo" class="footer-logo">
-                <p class="footer-desc">Crafting premium, high-performance native Android applications and immersive
-                    arcade experiences.</p>
-                <div class="footer-socials">
-                    <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank"
-                        class="social-link" title="Google Play Store">
-                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/company/droid-apks" target="_blank" class="social-link"
-                        title="LinkedIn">
-                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                        </svg>
-                    </a>
+    <!-- App Inspection Drawer (Modal) -->
+    <div class="drawer-backdrop" id="app-drawer-backdrop">
+        <div class="drawer-panel">
+            <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close drawer">&times;</button>
+            
+            <div style="display: flex; gap: 24px; align-items: flex-start; margin-bottom: 24px; flex-wrap: wrap;">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="App Icon" id="drawer-app-icon" style="width: 90px; height: 90px; border-radius: 22px; object-fit: cover; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <div>
+                    <span id="drawer-app-category" style="font-size: 0.82rem; font-weight: 700; color: var(--accent-emerald); text-transform: uppercase; letter-spacing: 0.08em;"></span>
+                    <h3 id="drawer-app-title" style="font-family: var(--font-heading); font-size: 2rem; color: #fff; margin-top: 4px;"></h3>
+                    <div id="drawer-tech-tags" style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;"></div>
                 </div>
             </div>
-            <div class="footer-col">
-                <h4 class="footer-title">Explore</h4>
-                <ul class="footer-links">
-                    <li><a href="#our-work">Featured Apps</a></li>
-                    <li><a href="#tech-stack">Technology Stack</a></li>
-                    <li><a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank">Google
-                            Play Store</a></li>
-                </ul>
+
+            <p id="drawer-app-desc" style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 24px;"></p>
+
+            <!-- Real in-app screenshot gallery -->
+            <div style="margin-bottom: 28px;">
+                <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 12px;">In-App Screenshots</div>
+                <div id="drawer-screenshots" style="display: flex; gap: 16px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: thin;"></div>
             </div>
-            <div class="footer-col">
-                <h4 class="footer-title">Contact</h4>
-                <ul class="footer-info">
-                    <li class="footer-info-item">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        support@droidapks.com
-                    </li>
-                </ul>
+
+            <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+                <a href="" target="_blank" rel="noopener noreferrer" id="drawer-app-play" class="btn-play-store" style="background: var(--accent-emerald); color: #041E15; border-color: var(--accent-emerald); flex: 1; justify-content: center; padding: 14px;">
+                    Get on Google Play
+                </a>
+                <a href="" id="drawer-app-details" class="btn-play-store" style="flex: 1; justify-content: center; padding: 14px;">
+                    Dedicated Spec Page
+                </a>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p class="copyright">© 2026 DroidApks. All rights reserved.</p>
-            <div class="footer-bottom-links">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
+    </div>
+
+    <!-- Studio Footer -->
+    <footer class="studio-footer">
+        <div class="nav-container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="brand-link">
+                        <div class="brand-logo-frame" style="width: 36px; height: 36px;">
+                            <img src="assets/images/logo.png" alt="DroidApks Logo">
+                        </div>
+                        <span class="brand-name" style="font-size: 1.2rem;">Droid<span>Apks</span></span>
+                    </a>
+                    <p class="footer-brand-bio">
+                        Engineering native Android arcade games, vector tools, and system utilities with clean architecture and safe design protocols.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-group-title">Navigation</h4>
+                    <ul class="footer-nav">
+                        <li><a href="#spatial-orbit">Spatial Galaxy</a></li>
+                        <li><a href="#apps-catalog">Published Apps</a></li>
+                        <li><a href="#engineering">Technology Stack</a></li>
+                        <li><a href="#contact">Studio Inquiries</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-group-title">Official Channels</h4>
+                    <ul class="footer-nav">
+                        <li><a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+                        <li><a href="https://www.linkedin.com/company/droid-apks" target="_blank" rel="noopener noreferrer">LinkedIn Official</a></li>
+                        <li><a href="mailto:support@droidapks.com">support@droidapks.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 DroidApks. All rights reserved.</p>
+                <div>
+                    <span style="color: var(--accent-emerald);">✦ 100% Native Android Architecture</span>
+                </div>
             </div>
         </div>
     </footer>
 
+    <!-- Three.js Local Engine -->
+    <script src="js/vendor/three.min.js"></script>
+    <!-- 3D Spatial Galaxy Engine -->
+    <script src="js/galaxy3d.js"></script>
+    <!-- Core Application Logic -->
     <script src="js/app.js"></script>
 </body>
 
