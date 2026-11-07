@@ -337,35 +337,21 @@ function initDrawer() {
         }
     });
 
-    // Handle "Inspect Specs" button clicks
-    document.querySelectorAll('.btn-inspect-drawer').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            const appName = btn.getAttribute('data-app-name');
-            const foundApp = APPS_CACHE.find(a => a.title.toLowerCase() === appName.toLowerCase());
-            if (foundApp) {
-                const card = btn.closest('.spatial-app-card');
-                const icon = card ? card.querySelector('.app-card-icon-box') : btn;
-                const sourceRect = icon ? icon.getBoundingClientRect() : btn.getBoundingClientRect();
-                openAppDrawer(foundApp, sourceRect);
-            }
-        });
-    });
-
-    // Also allow clicking anywhere on the catalog card
+    // Allow clicking anywhere on the catalog card to open app page directly (no dialog)
     document.querySelectorAll('.spatial-app-card').forEach(card => {
         card.style.cursor = 'pointer';
         card.addEventListener('click', (e) => {
-            if (e.target.closest('a') || e.target.closest('button')) return;
+            // Ignore if clicking the Play Store button or the direct inspect link
+            if (e.target.closest('.btn-card-playstore') || e.target.closest('.btn-inspect-drawer')) return;
+
             const titleEl = card.querySelector('.app-card-title');
             const appName = titleEl ? titleEl.textContent.trim() : '';
             const foundApp = APPS_CACHE.find(a => a.title.toLowerCase() === appName.toLowerCase());
-            if (foundApp) {
-                const icon = card.querySelector('.app-card-icon-box');
-                const sourceRect = icon ? icon.getBoundingClientRect() : card.getBoundingClientRect();
-                openAppDrawer(foundApp, sourceRect);
-            }
+            const targetUrl = (foundApp && foundApp.detail_page)
+                ? foundApp.detail_page
+                : `details.html?app=${encodeURIComponent(appName)}`;
+
+            window.location.href = targetUrl;
         });
     });
 }
