@@ -53,16 +53,16 @@ class AppGalaxy3D {
             this.container.appendChild(this.renderer.domElement);
 
             // 3. Lighting
-            const ambientLight = new THREE.AmbientLight(0xffffff, 1.2);
+            const ambientLight = new THREE.AmbientLight(0xffffff, 1.4);
             this.scene.add(ambientLight);
 
-            const pointLight = new THREE.PointLight(0x6366f1, 2.5, 100);
+            const pointLight = new THREE.PointLight(0x38bdf8, 2.2, 100);
             pointLight.position.set(0, 10, 15);
             this.scene.add(pointLight);
 
-            const greenLight = new THREE.PointLight(0x10b981, 2.0, 80);
-            greenLight.position.set(0, -10, -5);
-            this.scene.add(greenLight);
+            const fillLight = new THREE.PointLight(0xa78bfa, 1.8, 80);
+            fillLight.position.set(0, -10, -5);
+            this.scene.add(fillLight);
 
             // 4. Orbit Master Group
             this.orbitGroup = new THREE.Group();
@@ -89,40 +89,131 @@ class AppGalaxy3D {
     }
 
     buildCenterCore() {
-        // Inner glowing core
-        const coreGeo = new THREE.SphereGeometry(3.6, 32, 32);
-        const coreMat = new THREE.MeshStandardMaterial({
-            color: 0x10b981,
-            emissive: 0x059669,
-            emissiveIntensity: 0.8,
-            roughness: 0.2,
-            metalness: 0.8
-        });
-        this.coreMesh = new THREE.Mesh(coreGeo, coreMat);
-        this.scene.add(this.coreMesh);
+        this.centerCoreGroup = new THREE.Group();
+        this.scene.add(this.centerCoreGroup);
 
-        // Holographic wireframe halo around the core
-        const haloGeo = new THREE.IcosahedronGeometry(4.6, 1);
-        const haloMat = new THREE.MeshBasicMaterial({
-            color: 0x6366f1,
-            wireframe: true,
+        // 1. High-Precision Vector DroidApks Emblem Badge
+        const logoTexture = this.createCoreLogoTexture();
+        const emblemGeo = new THREE.PlaneGeometry(6.6, 6.6);
+        const emblemMat = new THREE.MeshBasicMaterial({
+            map: logoTexture,
             transparent: true,
-            opacity: 0.4
-        });
-        this.haloMesh = new THREE.Mesh(haloGeo, haloMat);
-        this.scene.add(this.haloMesh);
-
-        // Outer pulse ring
-        const ringGeo = new THREE.RingGeometry(5.2, 5.6, 64);
-        const ringMat = new THREE.MeshBasicMaterial({
-            color: 0x10b981,
             side: THREE.DoubleSide,
-            transparent: true,
-            opacity: 0.5
+            depthWrite: false
         });
-        this.pulseRing = new THREE.Mesh(ringGeo, ringMat);
-        this.pulseRing.rotation.x = Math.PI / 2;
-        this.scene.add(this.pulseRing);
+        this.emblemMesh = new THREE.Mesh(emblemGeo, emblemMat);
+        this.centerCoreGroup.add(this.emblemMesh);
+
+        // 2. Primary Gyroscopic Orbital Ring (Supernova Cyan)
+        const gyroGeo1 = new THREE.TorusGeometry(4.8, 0.08, 16, 96);
+        const gyroMat1 = new THREE.MeshStandardMaterial({
+            color: 0x38bdf8,
+            emissive: 0x0284c7,
+            emissiveIntensity: 0.8,
+            roughness: 0.25,
+            metalness: 0.85
+        });
+        this.gyroRing1 = new THREE.Mesh(gyroGeo1, gyroMat1);
+        this.gyroRing1.rotation.x = Math.PI / 3;
+        this.gyroRing1.rotation.y = Math.PI / 6;
+        this.centerCoreGroup.add(this.gyroRing1);
+
+        // 3. Secondary Counter-Rotating Gyroscopic Ring (Star Violet)
+        const gyroGeo2 = new THREE.TorusGeometry(5.8, 0.06, 16, 96);
+        const gyroMat2 = new THREE.MeshStandardMaterial({
+            color: 0xa78bfa,
+            emissive: 0x6d28d9,
+            emissiveIntensity: 0.8,
+            roughness: 0.25,
+            metalness: 0.85
+        });
+        this.gyroRing2 = new THREE.Mesh(gyroGeo2, gyroMat2);
+        this.gyroRing2.rotation.x = -Math.PI / 3.8;
+        this.gyroRing2.rotation.z = Math.PI / 4;
+        this.centerCoreGroup.add(this.gyroRing2);
+
+        // 4. Subtle Core Illuminator
+        const coreLight = new THREE.PointLight(0x38bdf8, 2.2, 45);
+        this.centerCoreGroup.add(coreLight);
+    }
+
+    createCoreLogoTexture() {
+        const canvas = document.createElement('canvas');
+        canvas.width = 512;
+        canvas.height = 512;
+        const ctx = canvas.getContext('2d');
+
+        // Circular dark glass badge backing with subtle cyan rim glow
+        const grad = ctx.createRadialGradient(256, 256, 40, 256, 256, 246);
+        grad.addColorStop(0, '#0c1527');
+        grad.addColorStop(0.85, '#060a17');
+        grad.addColorStop(1, 'rgba(56, 189, 248, 0.45)');
+
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(256, 256, 242, 0, Math.PI * 2);
+        ctx.fill();
+
+        // High-precision outer ring
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.7)';
+        ctx.lineWidth = 6;
+        ctx.beginPath();
+        ctx.arc(256, 256, 240, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Inner subtle ring
+        ctx.strokeStyle = 'rgba(147, 197, 253, 0.25)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(256, 256, 218, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // 24 Radial ticks around inner ring for engineering precision
+        ctx.strokeStyle = 'rgba(147, 197, 253, 0.4)';
+        ctx.lineWidth = 3;
+        for (let i = 0; i < 24; i++) {
+            const angle = (i / 24) * Math.PI * 2;
+            const x1 = 256 + Math.cos(angle) * 222;
+            const y1 = 256 + Math.sin(angle) * 222;
+            const x2 = 256 + Math.cos(angle) * 234;
+            const y2 = 256 + Math.sin(angle) * 234;
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+            ctx.stroke();
+        }
+
+        // Left angle bracket: < (Crisp Pure White)
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 40;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.beginPath();
+        ctx.moveTo(172, 160);
+        ctx.lineTo(96, 256);
+        ctx.lineTo(172, 352);
+        ctx.stroke();
+
+        // Right angle bracket: > (Crisp Pure White)
+        ctx.beginPath();
+        ctx.moveTo(340, 160);
+        ctx.lineTo(416, 256);
+        ctx.lineTo(340, 352);
+        ctx.stroke();
+
+        // Center Code Slash: / (Vibrant Emerald #34d399)
+        ctx.strokeStyle = '#34d399';
+        ctx.lineWidth = 42;
+        ctx.beginPath();
+        ctx.moveTo(224, 362);
+        ctx.lineTo(288, 150);
+        ctx.stroke();
+
+        const texture = new THREE.CanvasTexture(canvas);
+        texture.minFilter = THREE.LinearFilter;
+        texture.magFilter = THREE.LinearFilter;
+        texture.needsUpdate = true;
+        return texture;
     }
 
     buildStarfield() {
@@ -404,6 +495,8 @@ class AppGalaxy3D {
     animate() {
         requestAnimationFrame(() => this.animate());
 
+        const time = performance.now() * 0.0015;
+
         if (!this.isPaused) {
             this.targetRotation.y += this.autoRotateSpeed;
         }
@@ -414,15 +507,22 @@ class AppGalaxy3D {
         this.orbitGroup.rotation.x = this.currentRotation.x;
         this.orbitGroup.rotation.y = this.currentRotation.y;
 
-        if (this.coreMesh) this.coreMesh.rotation.y += 0.01;
-        if (this.haloMesh) {
-            this.haloMesh.rotation.x -= 0.008;
-            this.haloMesh.rotation.y += 0.006;
+        if (this.gyroRing1) {
+            this.gyroRing1.rotation.z += 0.012;
+            this.gyroRing1.rotation.y += 0.006;
         }
-        if (this.pulseRing) this.pulseRing.rotation.z += 0.005;
+        if (this.gyroRing2) {
+            this.gyroRing2.rotation.z -= 0.009;
+            this.gyroRing2.rotation.x += 0.007;
+        }
+        if (this.emblemMesh) {
+            // Billboard strictly towards the camera so the DroidApks emblem is always crisp & upright
+            this.emblemMesh.quaternion.copy(this.camera.quaternion);
+            const pulse = 1.0 + Math.sin(time * 2.2) * 0.025;
+            this.emblemMesh.scale.set(pulse, pulse, pulse);
+        }
         if (this.stars) this.stars.rotation.z += 0.0003;
 
-        const time = performance.now() * 0.0015;
         const invOrbitQuat = this.orbitGroup.quaternion.clone().invert();
 
         this.appNodes.forEach((node, i) => {
@@ -462,8 +562,8 @@ class AppGalaxy3D {
     renderCSS3DFallback() {
         this.container.innerHTML = `
             <div class="css-orbit-fallback" style="position: relative; width: 100%; height: 500px; display: flex; align-items: center; justify-content: center;">
-                <div class="orbit-center" style="width: 80px; height: 80px; border-radius: 50%; background: radial-gradient(circle, #10B981, #047857); box-shadow: 0 0 40px #10B981; display: flex; align-items: center; justify-content: center;">
-                    <img src="assets/images/logo.png" style="width: 50px; height: 50px; border-radius: 12px;">
+                <div class="orbit-center" style="width: 88px; height: 88px; border-radius: 50%; background: radial-gradient(circle, #0c1527, #060a17); border: 2px solid rgba(56, 189, 248, 0.6); box-shadow: 0 0 28px rgba(56, 189, 248, 0.35); display: flex; align-items: center; justify-content: center;">
+                    <img src="assets/images/logo-glyph.svg" alt="DroidApks" style="width: 54px; height: 54px; display: block;">
                 </div>
                 <div class="orbit-satellites" style="position: absolute; width: 100%; height: 100%; pointer-events: none;">
                     ${this.apps.map((app, i) => {

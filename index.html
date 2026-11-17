@@ -9,37 +9,37 @@
         content="DroidApks engineers and publishes high-performance native Android utilities, creative vector tools, and arcade games using Kotlin, Flutter, and Flame Engine.">
     <link rel="icon" href="assets/images/logo.png" type="image/png">
     
-    <!-- Modern Editorial Typography: Syne & Plus Jakarta Sans -->
+    <!-- Distinctive High-Craft Typography: Sora, Spline Sans, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;600;700;800&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Cache-busted Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=spatial-2.1">
+    <!-- Celestial Foundry Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=celestial-3.0">
 </head>
 
 <body>
 
-    <!-- Glass Header Navigation -->
+    <!-- Celestial Command Header -->
     <header class="glass-header">
         <div class="nav-container">
             <a href="index.html" class="brand-link" aria-label="DroidApks Home">
                 <div class="brand-logo-frame">
-                    <img src="assets/images/logo.png" alt="DroidApks Logo">
+                    <img src="assets/images/logo.svg" alt="DroidApks Logo">
                 </div>
                 <span class="brand-name">Droid<span>Apks</span></span>
             </a>
 
             <nav>
                 <ul class="nav-links">
-                    <li><a href="#spatial-orbit">Spatial Galaxy</a></li>
-                    <li><a href="#apps-catalog">Releases</a></li>
-                    <li><a href="#engineering">Technology</a></li>
-                    <li><a href="#contact">Studio Inquiries</a></li>
+                    <li><a href="#spatial-orbit">Observatory</a></li>
+                    <li><a href="#apps-catalog">Orbital Fleet</a></li>
+                    <li><a href="#engineering">Engineering Core</a></li>
+                    <li><a href="#contact">Studio Uplink</a></li>
                 </ul>
             </nav>
 
-            <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+            <div class="nav-actions">
                 <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank"
                     rel="noopener noreferrer" class="btn-play-store" aria-label="Google Play Store Developer Profile">
                     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -58,29 +58,73 @@
     </header>
 
     <main>
-        <!-- Hero: 3D Spatial App Galaxy -->
+        <!-- Hero: 3D Celestial Observatory & Interactive Fleet -->
         <section id="spatial-orbit" class="spatial-hero">
             <div class="hero-editorial">
+                <!-- Tactical Telemetry Ribbon -->
+                <div class="tactical-hud-bar">
+                    <div class="tactical-hud-item">
+                        <span class="hud-pulse-dot"></span>
+                        <span>STATUS: <strong>OPERATIONAL</strong></span>
+                    </div>
+                    <div class="tactical-hud-item">
+                        <span>SECTOR: <strong>01-ANDROID</strong></span>
+                    </div>
+                    <div class="tactical-hud-item">
+                        <span>FLEET: <strong>11 PROBES IN ORBIT</strong></span>
+                    </div>
+                </div>
+
                 <h1 class="hero-headline">
-                    Engineering Next-Gen <span class="text-gradient">Native Android</span> Experiences
+                    Engineering Next-Gen<br class="hero-mobile-break"> Native Android<br class="hero-mobile-break"> Experiences
                 </h1>
+                
                 <p class="hero-subline">
-                    We craft fluid arcade games, system utilities, and creative vector tools with Kotlin & Flutter. Explore our live spatial galaxy or browse published apps below.
+                    Precision-engineered arcade games, system utilities, and creative vector tools built with Kotlin, Flutter, and Flame Engine. Explore the live celestial observatory or inspect the fleet below.
                 </p>
+
+                <div class="hero-cta-group">
+                    <a href="#apps-catalog" class="btn-hero-primary">Explore Fleet (11 Apps)</a>
+                    <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer" class="btn-hero-secondary">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                            <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                        </svg>
+                        Google Play Profile
+                    </a>
+                </div>
             </div>
 
-            <!-- WebGL Three.js Viewport -->
+            <!-- WebGL Three.js Celestial Viewport -->
             <div class="galaxy-viewport" id="galaxy-viewport">
                 <div id="galaxy-canvas-container"></div>
+
+                <!-- Tactical Flight-Deck HUD Spotlight Overlay -->
+                <div class="galaxy-telemetry-overlay" id="galaxy-telemetry-overlay">
+                    <div class="telemetry-probe-info">
+                        <img src="assets/images/apps/Flying%20Bird.png" alt="Flying Bird" class="telemetry-probe-icon" id="telemetry-probe-icon">
+                        <div class="telemetry-probe-texts">
+                            <span class="telemetry-probe-label" id="telemetry-probe-label">SECTOR // ARCADE PROBE</span>
+                            <span class="telemetry-probe-title" id="telemetry-probe-title">Flying Bird</span>
+                        </div>
+                    </div>
+                    <div class="telemetry-probe-actions">
+                        <a href="details.html?app=Flying%20Bird" class="btn-telemetry-inspect" id="telemetry-probe-inspect">Inspect Specs</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.droidapks.flayingbird&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" id="telemetry-probe-play" title="Play Store">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Discovery Floor: Published Apps Catalog -->
+        <!-- Discovery Floor: Published Apps Fleet Catalog -->
         <section id="apps-catalog" class="discovery-section">
             <div class="discovery-container">
                 <div class="section-editorial-head">
-                    <span class="section-kicker">Releases & Catalog</span>
-                    <h2 class="section-h2">Published Applications</h2>
+                    <h2 class="section-h2">Published Applications Fleet</h2>
+                    <p class="section-desc">Browse our 11 production Android releases, arcade games, and productivity utilities with direct Google Play access.</p>
                 </div>
 
                 <!-- Category Filters -->
@@ -92,12 +136,16 @@
                     <button class="filter-pill-btn" data-filter="Tools & Finance">Finance (1)</button>
                 </div>
 
-                <!-- Apps Cards -->
+                <!-- Apps Cards Grid -->
                 <div class="spatial-apps-grid">
 
                     <!-- App 1: Flying Bird -->
-                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #10B981;">
+                    <article class="spatial-app-card" data-category="Arcade Game">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-01 // ARCADE</span>
+                                <span>100% OFFLINE</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/Flying%20Bird.png" alt="Flying Bird" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -125,8 +173,12 @@
                     </article>
 
                     <!-- App 2: 9 Tiles Runner -->
-                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #F43F5E;">
+                    <article class="spatial-app-card" data-category="Arcade Game">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-02 // RUNNER</span>
+                                <span>REFLEX MATRIX</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/9%20Tiles%20Runner.png" alt="9 Tiles Runner" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -154,8 +206,12 @@
                     </article>
 
                     <!-- App 3: Shapes Master -->
-                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #F59E0B;">
+                    <article class="spatial-app-card" data-category="Arcade Game">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-03 // PUZZLE</span>
+                                <span>GEOMETRY LOGIC</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/Shapes%20Master.png" alt="Shapes Master" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -183,8 +239,12 @@
                     </article>
 
                     <!-- App 4: Droid Download Manager -->
-                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #3B82F6;">
+                    <article class="spatial-app-card" data-category="Tools & Productivity">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-04 // TURBO ENGINE</span>
+                                <span>8-STREAM SAF</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/DDM.png" alt="Droid Download Manager" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -212,8 +272,12 @@
                     </article>
 
                     <!-- App 5: Save Shared Files -->
-                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #0EA5E9;">
+                    <article class="spatial-app-card" data-category="Tools & Productivity">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-05 // UTILITY</span>
+                                <span>INTENT RECEIVER</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/Save%20Shared%20Files.png" alt="Save Shared Files" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -241,8 +305,12 @@
                     </article>
 
                     <!-- App 6: Whiteboard Pro -->
-                    <article class="spatial-app-card" data-category="Productivity & Art" style="--app-card-accent: #8B5CF6;">
+                    <article class="spatial-app-card" data-category="Productivity & Art">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-06 // VECTOR LAB</span>
+                                <span>STYLUS PRESSURE</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/Whiteboard%20Pro.jpg" alt="Whiteboard Pro" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -270,8 +338,12 @@
                     </article>
 
                     <!-- App 7: My Finance -->
-                    <article class="spatial-app-card" data-category="Tools & Finance" style="--app-card-accent: #6366F1;">
+                    <article class="spatial-app-card" data-category="Tools & Finance">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-07 // VAULT</span>
+                                <span>LOCAL ENCRYPTED</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/My%20Finance.png" alt="My Finance" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -299,8 +371,12 @@
                     </article>
 
                     <!-- App 8: LaTorrent -->
-                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #06B6D4;">
+                    <article class="spatial-app-card" data-category="Tools & Productivity">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-08 // P2P CLIENT</span>
+                                <span>ZERO THROTTLING</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/LaTorrent.png" alt="LaTorrent" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -328,8 +404,12 @@
                     </article>
 
                     <!-- App 9: All PDF Tools -->
-                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #EF4444;">
+                    <article class="spatial-app-card" data-category="Tools & Productivity">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-09 // SUITE</span>
+                                <span>ON-DEVICE PROCESSING</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/All%20PDF%20Tools.png" alt="All PDF Tools" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -357,8 +437,12 @@
                     </article>
 
                     <!-- App 10: Verba -->
-                    <article class="spatial-app-card" data-category="Tools & Productivity" style="--app-card-accent: #8B5CF6;">
+                    <article class="spatial-app-card" data-category="Tools & Productivity">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-10 // LINGUISTICS</span>
+                                <span>OFFLINE LESSONS</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/Verba.png" alt="Verba" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -386,8 +470,12 @@
                     </article>
 
                     <!-- App 11: Tile Match Puzzle -->
-                    <article class="spatial-app-card" data-category="Arcade Game" style="--app-card-accent: #F59E0B;">
+                    <article class="spatial-app-card" data-category="Arcade Game">
                         <div>
+                            <div class="app-card-topbar">
+                                <span class="app-card-badge">PRB-11 // ARCADE</span>
+                                <span>FAST-PACED MATCH-3</span>
+                            </div>
                             <div class="app-card-header">
                                 <img src="assets/images/apps/Tile%20Match%20Puzzle.png" alt="Tile Match Puzzle" class="app-card-icon-box">
                                 <div class="app-card-headings">
@@ -422,30 +510,38 @@
         <section id="engineering" class="matrix-section">
             <div class="discovery-container">
                 <div class="section-editorial-head">
-                    <span class="section-kicker">Architecture</span>
-                    <h2 class="section-h2">Engineering Matrix</h2>
+                    <h2 class="section-h2">Engineering Matrix & Architecture</h2>
+                    <p class="section-desc">Our production applications leverage clean architecture, native platform toolkits, and robust local-first storage paradigms.</p>
                 </div>
 
                 <div class="matrix-grid">
                     <div class="matrix-card">
-                        <div class="matrix-icon-box">
-                            <img src="assets/images/techs/kotlin.svg" alt="Kotlin">
+                        <div class="matrix-card-header">
+                            <img src="assets/images/techs/kotlin.svg" alt="Kotlin" class="matrix-tech-icon">
+                            <h3 class="matrix-title">Kotlin Runtime</h3>
                         </div>
-                        <h3 class="matrix-title">Kotlin</h3>
                         <p class="matrix-desc">Low-level Android SDK integrations, background tasks, and SAF file systems.</p>
-                    </div>
-
-                    <div class="matrix-card">
-                        <div class="matrix-icon-box">
-                            <img src="assets/images/techs/flutter.svg" alt="Flutter">
+                        <div class="matrix-specs-meta">
+                            <span>MEMORY: ZERO LEAK</span>
+                            <span>SDK: 34+ COMPLIANT</span>
                         </div>
-                        <h3 class="matrix-title">Flutter</h3>
-                        <p class="matrix-desc">Natively compiled UI framework for building fluid, 60fps responsive interfaces across Android screen sizes.</p>
                     </div>
 
                     <div class="matrix-card">
-                        <div class="matrix-icon-box">
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <div class="matrix-card-header">
+                            <img src="assets/images/techs/flutter.svg" alt="Flutter" class="matrix-tech-icon">
+                            <h3 class="matrix-title">Flutter Canvas</h3>
+                        </div>
+                        <p class="matrix-desc">Natively compiled UI framework for building fluid, 60fps responsive interfaces across Android screen sizes.</p>
+                        <div class="matrix-specs-meta">
+                            <span>RENDER: 60-120 FPS</span>
+                            <span>MULTI-FORM FACTOR</span>
+                        </div>
+                    </div>
+
+                    <div class="matrix-card">
+                        <div class="matrix-card-header">
+                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="matrix-tech-icon">
                                 <defs>
                                     <linearGradient id="flame-grad" x1="0%" y1="100%" x2="100%" y2="0%">
                                         <stop offset="0%" stop-color="#ff5722" />
@@ -454,76 +550,91 @@
                                 </defs>
                                 <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" fill="url(#flame-grad)" />
                             </svg>
+                            <h3 class="matrix-title">Flame Game Engine</h3>
                         </div>
-                        <h3 class="matrix-title">Flame Engine</h3>
                         <p class="matrix-desc">High-performance 2D game engine powering collision physics, sprite animations, and arcade loops.</p>
+                        <div class="matrix-specs-meta">
+                            <span>LOOP: DELTA-TIME TICK</span>
+                            <span>COLLISION: AABB / RAYS</span>
+                        </div>
                     </div>
 
                     <div class="matrix-card">
-                        <div class="matrix-icon-box">
-                            <img src="assets/images/techs/supabase.svg" alt="Supabase">
+                        <div class="matrix-card-header">
+                            <img src="assets/images/techs/supabase.svg" alt="Supabase" class="matrix-tech-icon">
+                            <h3 class="matrix-title">Supabase Edge</h3>
                         </div>
-                        <h3 class="matrix-title">Supabase</h3>
                         <p class="matrix-desc">Real-time database and edge API layer providing instantaneous synchronization and storage.</p>
+                        <div class="matrix-specs-meta">
+                            <span>SYNC: POSTGRES WEBSOCKET</span>
+                            <span>AUTH: RLS SECURED</span>
+                        </div>
                     </div>
 
                     <div class="matrix-card">
-                        <div class="matrix-icon-box">
-                            <img src="assets/images/techs/firebase.svg" alt="Firebase">
+                        <div class="matrix-card-header">
+                            <img src="assets/images/techs/firebase.svg" alt="Firebase" class="matrix-tech-icon">
+                            <h3 class="matrix-title">Firebase Diagnostics</h3>
                         </div>
-                        <h3 class="matrix-title">Firebase</h3>
                         <p class="matrix-desc">Cloud infrastructure backing app analytics, crash diagnostic monitoring, and real-time remote configuration.</p>
+                        <div class="matrix-specs-meta">
+                            <span>DIAGNOSTICS: CRASHLYTICS</span>
+                            <span>CONFIG: REMOTE OVERRIDE</span>
+                        </div>
                     </div>
 
                     <div class="matrix-card">
-                        <div class="matrix-icon-box">
-                            <img src="assets/images/techs/flutterFlow.png" alt="FlutterFlow">
+                        <div class="matrix-card-header">
+                            <img src="assets/images/techs/flutterFlow.png" alt="FlutterFlow" class="matrix-tech-icon">
+                            <h3 class="matrix-title">FlutterFlow Rapid Deck</h3>
                         </div>
-                        <h3 class="matrix-title">FlutterFlow</h3>
                         <p class="matrix-desc">Rapid visual application builder enabling accelerated prototyping and custom action deployment.</p>
+                        <div class="matrix-specs-meta">
+                            <span>DEPLOY: RAPID PROTOTYPE</span>
+                            <span>STATE: DECOUPLED ARCH</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Studio Direct Comms (Contact) -->
+        <!-- Studio Direct Uplink (Contact) -->
         <section id="contact" class="comms-section">
             <div class="comms-container">
-                <div>
-                    <span class="section-kicker">Direct Connection</span>
-                    <h2 class="section-h2" style="margin-bottom: 18px;">Studio Inquiries</h2>
-                    <p class="hero-subline" style="margin: 0 0 32px 0;">
-                        Submit feedback, report an issue, or propose a collaboration directly with DroidApks developers.
+                <div class="comms-info-pane">
+                    <h2 class="section-h2">Studio Inquiries & Direct Uplink</h2>
+                    <p class="section-desc" style="margin-bottom: 28px;">
+                        Submit feedback, report a technical issue, or propose an application collaboration directly with DroidApks engineers.
                     </p>
 
-                    <div style="display: flex; flex-direction: column; gap: 16px;">
-                        <div style="display: flex; align-items: center; gap: 14px;">
-                            <div style="width: 42px; height: 42px; border-radius: 10px; background: rgba(16, 185, 129, 0.1); border: 1px solid var(--border-emerald); display: flex; align-items: center; justify-content: center; color: var(--accent-emerald);">
+                    <div class="comms-channels-list">
+                        <div class="comms-channel-item">
+                            <div class="channel-icon-frame">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                                 </svg>
                             </div>
-                            <div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">EMAIL SUPPORT</div>
-                                <a href="mailto:support@droidapks.com" style="font-weight: 600; color: var(--text-primary);">support@droidapks.com</a>
+                            <div class="channel-texts">
+                                <span class="channel-label">EMAIL SUPPORT</span>
+                                <a href="mailto:support@droidapks.com" class="channel-link">support@droidapks.com</a>
                             </div>
                         </div>
 
-                        <div style="display: flex; align-items: center; gap: 14px;">
-                            <div style="width: 42px; height: 42px; border-radius: 10px; background: rgba(99, 102, 241, 0.1); border: 1px solid var(--border-glass); display: flex; align-items: center; justify-content: center; color: var(--accent-indigo);">
+                        <div class="comms-channel-item">
+                            <div class="channel-icon-frame" style="background: rgba(167, 139, 250, 0.1); border-color: rgba(167, 139, 250, 0.35); color: var(--accent-violet);">
                                 <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
                                     <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
                                 </svg>
                             </div>
-                            <div>
-                                <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">PLAY STORE PROFILE</div>
-                                <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer" style="font-weight: 600; color: var(--text-primary);">DroidApks Developer Page</a>
+                            <div class="channel-texts">
+                                <span class="channel-label">PLAY STORE PROFILE</span>
+                                <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer" class="channel-link">DroidApks Developer Page</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Comms Form -->
+                <!-- Uplink Form -->
                 <div class="comms-card-form">
                     <form id="studio-comms-form">
                         <div class="form-group">
@@ -538,7 +649,7 @@
                             <label class="form-label" for="comms-message">Message</label>
                             <textarea id="comms-message" class="form-input" placeholder="Tell us about your project or inquiry..." required></textarea>
                         </div>
-                        <button type="submit" class="btn-comms-send">Send Message</button>
+                        <button type="submit" class="btn-comms-send">Transmit Message</button>
                     </form>
                 </div>
             </div>
@@ -551,56 +662,56 @@
             <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close drawer">&times;</button>
             
             <div style="display: flex; gap: 24px; align-items: flex-start; margin-bottom: 24px; flex-wrap: wrap;">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="App Icon" id="drawer-app-icon" style="width: 90px; height: 90px; border-radius: 22px; object-fit: cover; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="App Icon" id="drawer-app-icon" style="width: 84px; height: 84px; border-radius: 18px; object-fit: cover; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
                 <div>
-                    <span id="drawer-app-category" style="font-size: 0.82rem; font-weight: 700; color: var(--accent-emerald); text-transform: uppercase; letter-spacing: 0.08em;"></span>
-                    <h3 id="drawer-app-title" style="font-family: var(--font-heading); font-size: 2rem; color: #fff; margin-top: 4px;"></h3>
+                    <span id="drawer-app-category" style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; color: var(--accent-emerald); letter-spacing: 0.05em;"></span>
+                    <h3 id="drawer-app-title" style="font-family: var(--font-heading); font-size: 1.8rem; color: #fff; margin-top: 4px;"></h3>
                     <div id="drawer-tech-tags" style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;"></div>
                 </div>
             </div>
 
-            <p id="drawer-app-desc" style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 24px;"></p>
+            <p id="drawer-app-desc" style="font-size: 1rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 24px;"></p>
 
             <!-- Real in-app screenshot gallery -->
             <div style="margin-bottom: 28px;">
-                <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 12px;">In-App Screenshots</div>
+                <div style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 12px;">In-App Screenshots</div>
                 <div id="drawer-screenshots" style="display: flex; gap: 16px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: thin;"></div>
             </div>
 
             <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-                <a href="" target="_blank" rel="noopener noreferrer" id="drawer-app-play" class="btn-play-store" style="background: var(--accent-emerald); color: #041E15; border-color: var(--accent-emerald); flex: 1; justify-content: center; padding: 14px;">
+                <a href="" target="_blank" rel="noopener noreferrer" id="drawer-app-play" class="btn-play-cta" style="flex: 1; justify-content: center; padding: 14px;">
                     Get on Google Play
                 </a>
-                <a href="" id="drawer-app-details" class="btn-play-store" style="flex: 1; justify-content: center; padding: 14px;">
+                <a href="" id="drawer-app-details" class="btn-back-link" style="flex: 1; justify-content: center; padding: 14px;">
                     Dedicated Spec Page
                 </a>
             </div>
         </div>
     </div>
 
-    <!-- Studio Footer -->
+    <!-- Studio Architectural Footer -->
     <footer class="studio-footer">
-        <div class="nav-container">
+        <div class="nav-container" style="flex-direction: column; align-items: stretch;">
             <div class="footer-top">
                 <div>
                     <a href="index.html" class="brand-link">
                         <div class="brand-logo-frame" style="width: 36px; height: 36px;">
-                            <img src="assets/images/logo.png" alt="DroidApks Logo">
+                            <img src="assets/images/logo.svg" alt="DroidApks Logo">
                         </div>
                         <span class="brand-name" style="font-size: 1.2rem;">Droid<span>Apks</span></span>
                     </a>
                     <p class="footer-brand-bio">
-                        Engineering native Android arcade games, vector tools, and system utilities with clean architecture and safe design protocols.
+                        Engineering native Android arcade games, vector tools, and system utilities with clean architecture, high-performance runtimes, and privacy-first storage.
                     </p>
                 </div>
 
                 <div>
                     <h4 class="footer-group-title">Navigation</h4>
                     <ul class="footer-nav">
-                        <li><a href="#spatial-orbit">Spatial Galaxy</a></li>
-                        <li><a href="#apps-catalog">Published Apps</a></li>
-                        <li><a href="#engineering">Technology Stack</a></li>
-                        <li><a href="#contact">Studio Inquiries</a></li>
+                        <li><a href="#spatial-orbit">Observatory</a></li>
+                        <li><a href="#apps-catalog">Orbital Fleet</a></li>
+                        <li><a href="#engineering">Engineering Core</a></li>
+                        <li><a href="#contact">Studio Uplink</a></li>
                     </ul>
                 </div>
 
@@ -609,6 +720,7 @@
                     <ul class="footer-nav">
                         <li><a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
                         <li><a href="https://www.linkedin.com/company/droid-apks" target="_blank" rel="noopener noreferrer">LinkedIn Official</a></li>
+                        <li><a href="app-ads.txt" target="_blank">app-ads.txt Verification</a></li>
                         <li><a href="mailto:support@droidapks.com">support@droidapks.com</a></li>
                     </ul>
                 </div>
@@ -616,8 +728,8 @@
 
             <div class="footer-bottom">
                 <p>&copy; 2026 DroidApks. All rights reserved.</p>
-                <div>
-                    <span style="color: var(--accent-emerald);">✦ 100% Native Android Architecture</span>
+                <div class="footer-badge-compliance">
+                    <span>✦ 100% Native Android Architecture & Compliant Publisher</span>
                 </div>
             </div>
         </div>
@@ -625,10 +737,10 @@
 
     <!-- Three.js Local Engine -->
     <script src="js/vendor/three.min.js"></script>
-    <!-- 3D Spatial Galaxy Engine -->
-    <script src="js/galaxy3d.js"></script>
+    <!-- 3D Celestial Galaxy Engine -->
+    <script src="js/galaxy3d.js?v=logo-core-2.1"></script>
     <!-- Core Application Logic -->
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=2.1"></script>
 </body>
 
 </html>

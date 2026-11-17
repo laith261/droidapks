@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+    <!-- Left Bracket < -->
+    <path d="M 175 160 L 95 256 L 175 352" 
+          fill="none" 
+          stroke="#f8fafc" 
+          stroke-width="46" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+    
+    <!-- Central Code Slash / -->
+    <line x1="225" y1="365" x2="287" y2="147" 
+          stroke="#34d399" 
+          stroke-width="48" 
+          stroke-linecap="round" />
+    
+    <!-- Right Bracket > -->
+    <path d="M 337 160 L 417 256 L 337 352" 
+          fill="none" 
+          stroke="#f8fafc" 
+          stroke-width="46" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+</svg>

@@ -9,344 +9,53 @@
         content="Inspect technical specifications, package IDs, and official screenshots from DroidApks.">
     <link rel="icon" href="assets/images/logo.png" type="image/png">
     
-    <!-- Modern Editorial Typography: Syne & Plus Jakarta Sans -->
+    <!-- Distinctive High-Craft Typography: Sora, Spline Sans, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;600;700;800&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="css/style.css?v=spatial-2.1">
-    <style>
-        :root {
-            --app-accent: #10B981;
-            --app-accent-glow: rgba(16, 185, 129, 0.35);
-        }
-
-        .details-page-hero {
-            padding-top: calc(var(--nav-height) + 40px);
-            padding-bottom: 50px;
-            position: relative;
-        }
-
-        .details-card-glass {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-glass);
-            border-radius: var(--radius-lg);
-            padding: 44px;
-            backdrop-filter: blur(20px);
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
-            display: flex;
-            flex-direction: column;
-            gap: 36px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .details-card-glass::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--accent-indigo), var(--app-accent), var(--accent-emerald));
-        }
-
-        /* Top Hero Row: Icon + Meta + CTA */
-        .details-hero-top {
-            display: flex;
-            align-items: flex-start;
-            gap: 36px;
-            width: 100%;
-        }
-
-        .details-icon-large {
-            width: 130px;
-            height: 130px;
-            border-radius: 28px;
-            object-fit: cover;
-            background: #ffffff;
-            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 30px var(--app-accent-glow);
-            border: 2px solid rgba(255, 255, 255, 0.2);
-            flex-shrink: 0;
-        }
-
-        .details-hero-meta {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-        }
-
-        .details-badge {
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: var(--app-accent);
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: 8px;
-        }
-
-        .details-h1 {
-            font-family: var(--font-heading);
-            font-size: clamp(2.2rem, 4vw, 3.4rem);
-            font-weight: 800;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            line-height: 1.15;
-            margin-bottom: 14px;
-        }
-
-        .details-tech-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 24px;
-        }
-
-        .details-actions-group {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            flex-wrap: wrap;
-        }
-
-        .btn-play-cta {
-            background: var(--app-accent);
-            color: #041E15 !important;
-            border-color: var(--app-accent);
-            font-weight: 700;
-            box-shadow: 0 10px 25px var(--app-accent-glow);
-            transition: all 0.25s ease;
-        }
-
-        .btn-play-cta:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 14px 30px var(--app-accent-glow);
-        }
-
-        /* Specifications Bar */
-        .details-specs-bar {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 16px;
-            padding: 22px 28px;
-            background: rgba(255, 255, 255, 0.025);
-            border: 1px solid var(--border-glass);
-            border-radius: var(--radius-md);
-            width: 100%;
-        }
-
-        .spec-item {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .spec-label {
-            font-size: 0.74rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--text-muted);
-        }
-
-        .spec-value {
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            word-break: break-all;
-        }
-
-        /* Overview & Structured Description Section */
-        .details-desc-section {
-            width: 100%;
-            border-top: 1px solid var(--border-glass);
-            padding-top: 32px;
-        }
-
-        .details-section-heading {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            margin-bottom: 20px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .details-lead-para {
-            font-size: 1.05rem;
-            color: var(--text-secondary);
-            line-height: 1.75;
-            margin-bottom: 20px;
-        }
-
-        .details-feature-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--app-accent);
-            margin-top: 28px;
-            margin-bottom: 12px;
-            letter-spacing: 0.01em;
-        }
-
-        .details-feature-list {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 24px 0;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .details-feature-list li {
-            font-size: 0.98rem;
-            color: var(--text-secondary);
-            line-height: 1.6;
-            padding-left: 22px;
-            position: relative;
-        }
-
-        .details-feature-list li::before {
-            content: "✦";
-            position: absolute;
-            left: 0;
-            color: var(--app-accent);
-            font-size: 0.8rem;
-            top: 1px;
-        }
-
-        /* Screenshots Track */
-        .screenshots-scroll-track {
-            display: flex;
-            gap: 20px;
-            overflow-x: auto;
-            padding: 16px 0 24px;
-            scroll-snap-type: x mandatory;
-            scrollbar-width: thin;
-        }
-
-        .screenshot-item {
-            height: 480px;
-            border-radius: 20px;
-            border: 1px solid var(--border-glass);
-            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
-            scroll-snap-align: start;
-            flex-shrink: 0;
-            transition: transform 0.25s ease, border-color 0.25s ease;
-            background: #000;
-        }
-
-        .screenshot-item:hover {
-            transform: translateY(-4px);
-            border-color: var(--app-accent);
-        }
-
-        /* Related App Cards */
-        .related-apps-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 20px;
-            margin-top: 24px;
-        }
-
-        .related-card-item {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-glass);
-            border-radius: var(--radius-md);
-            padding: 18px;
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            transition: all var(--transition-smooth);
-        }
-
-        .related-card-item:hover {
-            border-color: var(--border-highlight);
-            background: var(--bg-surface-elevated);
-            transform: translateY(-3px);
-        }
-
-        .related-icon {
-            width: 54px;
-            height: 54px;
-            border-radius: 14px;
-            object-fit: cover;
-            background: #fff;
-            flex-shrink: 0;
-        }
-
-        .related-name {
-            font-family: var(--font-heading);
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-
-        .related-category {
-            font-size: 0.78rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-        }
-
-        @media (max-width: 900px) {
-            .details-hero-top {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-            }
-
-            .details-hero-meta {
-                align-items: center;
-            }
-
-            .details-tech-row {
-                justify-content: center;
-            }
-
-            .details-actions-group {
-                justify-content: center;
-                width: 100%;
-            }
-
-            .screenshot-item {
-                height: 380px;
-            }
-        }
-    </style>
+    <!-- Celestial Foundry Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=celestial-3.0">
 </head>
 
 <body>
 
-    <!-- Glass Header Navigation -->
+    <!-- Celestial Command Header -->
     <header class="glass-header">
         <div class="nav-container">
             <a href="index.html" class="brand-link" aria-label="DroidApks Home">
                 <div class="brand-logo-frame">
-                    <img src="assets/images/logo.png" alt="DroidApks Logo">
+                    <img src="assets/images/logo.svg" alt="DroidApks Logo">
                 </div>
                 <span class="brand-name">Droid<span>Apks</span></span>
             </a>
 
             <div class="nav-actions">
+                <a href="index.html#apps-catalog" class="btn-back-link">
+                    <span>←</span> Return to Fleet
+                </a>
             </div>
         </div>
     </header>
 
     <!-- Main Content Container -->
     <main id="app-content" style="display: none;">
-        <!-- App Hero -->
+        <!-- App Mission Specification Hero -->
         <section class="details-page-hero">
             <div class="discovery-container">
+                <!-- Breadcrumb navigation (clean structural trail, no floating eyebrow chip) -->
+                <nav class="details-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Fleet Catalog</a>
+                    <span>/</span>
+                    <span id="app-category-label">Application Specs</span>
+                </nav>
+
                 <div class="details-card-glass">
                     <!-- Top Row: Icon + Meta + CTA -->
                     <div class="details-hero-top">
                         <img id="app-icon" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="App Icon" class="details-icon-large">
                         
                         <div class="details-hero-meta">
-                            <span class="details-badge" id="app-category-label">Published Native Application</span>
                             <h1 id="app-title" class="details-h1"></h1>
                             
                             <div class="details-tech-row" id="app-tech-container">
@@ -354,11 +63,14 @@
                             </div>
 
                             <div class="details-actions-group">
-                                <a id="app-play-link" href="" class="btn-play-store btn-play-cta" target="_blank" rel="noopener noreferrer">
+                                <a id="app-play-link" href="" class="btn-play-cta" target="_blank" rel="noopener noreferrer">
                                     <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
                                         <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
                                     </svg>
                                     Download on Google Play
+                                </a>
+                                <a href="index.html#apps-catalog" class="btn-back-link">
+                                    All Releases
                                 </a>
                             </div>
                         </div>
@@ -368,27 +80,25 @@
                     <div class="details-specs-bar" id="app-specs-bar">
                         <div class="spec-item">
                             <span class="spec-label">Package Identifier</span>
-                            <span class="spec-value" id="spec-package-id">-</span>
+                            <span class="spec-val spec-value" id="spec-package-id">-</span>
                         </div>
                         <div class="spec-item">
                             <span class="spec-label">Architecture</span>
-                            <span class="spec-value">100% Native Architecture</span>
+                            <span class="spec-val spec-value">100% Native Architecture</span>
                         </div>
                         <div class="spec-item">
                             <span class="spec-label">Offline Capability</span>
-                            <span class="spec-value">Fully Offline Playable</span>
+                            <span class="spec-val spec-value">Fully Offline Playable</span>
                         </div>
                         <div class="spec-item">
                             <span class="spec-label">Verification</span>
-                            <span class="spec-value">Google Play Verified</span>
+                            <span class="spec-val spec-value">Google Play Verified</span>
                         </div>
                     </div>
 
                     <!-- App Overview & Structured Description -->
                     <div class="details-desc-section">
-                        <h3 class="details-section-heading">
-                            <span>✦</span> Overview & Technical Features
-                        </h3>
+                        <h2 class="details-section-heading">Overview & Technical Features</h2>
                         <div id="app-desc-container">
                             <!-- Injected formatted sections & bullet points -->
                         </div>
@@ -398,54 +108,91 @@
         </section>
 
         <!-- Screenshots Gallery -->
-        <section class="discovery-section" style="padding-top: 0;">
+        <section class="discovery-section" style="padding-top: 20px;">
             <div class="discovery-container">
                 <div class="section-editorial-head">
-                    <span class="section-kicker">Interface Showcase</span>
-                    <h2 class="section-h2">Official Screenshots</h2>
+                    <h2 class="section-h2">In-App Screenshots & Capture Bay</h2>
+                    <p class="section-desc">Authentic on-device captures directly from real production Android test units.</p>
                 </div>
-
-                <div class="screenshots-scroll-track" id="app-screenshots-container">
-                    <!-- Dynamic screenshots injected here -->
+                
+                <div class="screenshots-scroll-container" id="app-screenshots-container">
+                    <!-- Dynamic screenshots injected -->
                 </div>
             </div>
         </section>
 
-        <!-- Related Apps Section -->
-        <section class="discovery-section" style="padding-top: 0;">
+        <!-- Related Fleet Releases -->
+        <section class="discovery-section">
             <div class="discovery-container">
                 <div class="section-editorial-head">
-                    <span class="section-kicker">More from DroidApks</span>
-                    <h2 class="section-h2">Other Native Releases</h2>
+                    <h2 class="section-h2">Explore Other Fleet Releases</h2>
+                    <p class="section-desc">Discover more high-performance games and tools engineered by DroidApks.</p>
                 </div>
 
                 <div class="related-apps-grid" id="more-apps-grid">
-                    <!-- Dynamic related apps injected here -->
+                    <!-- Related cards injected -->
                 </div>
             </div>
         </section>
     </main>
 
     <!-- Error State Container -->
-    <div id="error-content" style="display: none; padding: 160px 24px; text-align: center; min-height: 70vh; flex-direction: column; align-items: center; justify-content: center;">
-        <h1 class="section-h2" style="margin-bottom: 16px;">App Not Found</h1>
-        <p class="hero-subline" style="margin-bottom: 28px;">The requested application could not be found or has been moved.</p>
-        <a href="index.html" class="btn-play-store" style="background: var(--accent-emerald); color: #041E15;">Return to Homepage</a>
+    <div id="error-content" style="display: none; min-height: 80vh; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 40px;">
+        <h2 class="section-h2" style="margin-bottom: 14px;">Probe Not Found in Fleet</h2>
+        <p class="hero-subline" style="margin-bottom: 28px;">The requested application telemetry could not be resolved from current fleet records.</p>
+        <a href="index.html#apps-catalog" class="btn-hero-primary">Return to Fleet Directory</a>
     </div>
 
-    <!-- Studio Footer -->
+    <!-- Studio Architectural Footer -->
     <footer class="studio-footer">
-        <div class="nav-container">
+        <div class="nav-container" style="flex-direction: column; align-items: stretch;">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="brand-link">
+                        <div class="brand-logo-frame" style="width: 36px; height: 36px;">
+                            <img src="assets/images/logo.svg" alt="DroidApks Logo">
+                        </div>
+                        <span class="brand-name" style="font-size: 1.2rem;">Droid<span>Apks</span></span>
+                    </a>
+                    <p class="footer-brand-bio">
+                        Engineering native Android arcade games, vector tools, and system utilities with clean architecture, high-performance runtimes, and privacy-first storage.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-group-title">Navigation</h4>
+                    <ul class="footer-nav">
+                        <li><a href="index.html#spatial-orbit">Observatory</a></li>
+                        <li><a href="index.html#apps-catalog">Orbital Fleet</a></li>
+                        <li><a href="index.html#engineering">Engineering Core</a></li>
+                        <li><a href="index.html#contact">Studio Uplink</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-group-title">Official Channels</h4>
+                    <ul class="footer-nav">
+                        <li><a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+                        <li><a href="https://www.linkedin.com/company/droid-apks" target="_blank" rel="noopener noreferrer">LinkedIn Official</a></li>
+                        <li><a href="app-ads.txt" target="_blank">app-ads.txt Verification</a></li>
+                        <li><a href="mailto:support@droidapks.com">support@droidapks.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
             <div class="footer-bottom">
                 <p>&copy; 2026 DroidApks. All rights reserved.</p>
-                <div>
-                    <span style="color: var(--accent-emerald);">✦ 100% Native Android Architecture</span>
+                <div class="footer-badge-compliance">
+                    <span>✦ 100% Native Android Architecture & Compliant Publisher</span>
                 </div>
             </div>
         </div>
     </footer>
 
+    <!-- Core Application Logic -->
     <script src="js/app.js"></script>
+
+    <!-- Application Spec Logic -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const urlParams = new URLSearchParams(window.location.search);
@@ -457,101 +204,74 @@
             }
 
             fetch('apps_data.json')
-                .then(response => {
-                    if (!response.ok) throw new Error('Failed to load apps data');
-                    return response.json();
+                .then(res => {
+                    if (!res.ok) throw new Error('Network error loading apps_data.json');
+                    return res.json();
                 })
                 .then(data => {
-                    let matchedKey = Object.keys(data).find(k => k.toLowerCase() === appQuery.toLowerCase());
-                    if (!matchedKey || !data[matchedKey] || data[matchedKey].length === 0) {
-                        if (!loadFromDefaultApps(appQuery)) {
-                            showError();
+                    let matchedApp = null;
+                    const cleanQuery = appQuery.trim().toLowerCase();
+
+                    // Search keys
+                    for (const key of Object.keys(data)) {
+                        if (key.toLowerCase() === cleanQuery) {
+                            matchedApp = data[key][0];
+                            break;
                         }
-                        return;
                     }
-                    renderAppDetails(data[matchedKey][0], data);
-                })
-                .catch(err => {
-                    console.warn('Network fetch failed or blocked; attempting fallback cache:', err);
-                    if (!loadFromDefaultApps(appQuery)) {
+
+                    // Fallback search by title
+                    if (!matchedApp) {
+                        for (const key of Object.keys(data)) {
+                            const item = data[key][0];
+                            if (item.title && item.title.toLowerCase() === cleanQuery) {
+                                matchedApp = item;
+                                break;
+                            }
+                        }
+                    }
+
+                    if (matchedApp) {
+                        renderAppDetails(matchedApp, data);
+                    } else {
                         showError();
                     }
+                })
+                .catch(err => {
+                    console.error('Failed to load app details:', err);
+                    showError();
                 });
         });
 
-        function loadFromDefaultApps(query) {
-            if (typeof DEFAULT_APPS !== 'undefined' && Array.isArray(DEFAULT_APPS)) {
-                const app = DEFAULT_APPS.find(a => a.title.toLowerCase() === query.toLowerCase());
-                if (app) {
-                    const mockData = {};
-                    DEFAULT_APPS.forEach(item => {
-                        mockData[item.title.toLowerCase()] = [item];
-                    });
-                    renderAppDetails(app, mockData);
-                    return true;
-                }
-            }
-            return false;
-        }
-
         function hexToRgba(hex, alpha) {
-            hex = hex.replace('#', '');
-            if (hex.length === 3) hex = hex.split('').map(c => c + c).join('');
-            let r = parseInt(hex.substring(0, 2), 16);
-            let g = parseInt(hex.substring(2, 4), 16);
-            let b = parseInt(hex.substring(4, 6), 16);
-            return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+            let c;
+            if (/^#([A-Fa-f0-9]{3}){1,2}$/.test(hex)) {
+                c = hex.substring(1).split('');
+                if (c.length === 3) {
+                    c = [c[0], c[0], c[1], c[1], c[2], c[2]];
+                }
+                c = '0x' + c.join('');
+                return `rgba(${[(c >> 16) & 255, (c >> 8) & 255, c & 255].join(',')},${alpha})`;
+            }
+            return hex;
         }
 
-        function formatDescriptionHTML(rawDesc) {
-            if (!rawDesc) return '';
+        function formatDescriptionHTML(desc) {
+            if (!desc) return '';
 
-            const sectionKeywords = [
-                'UNIQUE BIRDS AND UPGRADEABLE ABILITIES',
-                'GAMEPLAY BOOSTS AND REWARDS',
-                'CUSTOM FLIGHT TRAILS',
-                'DAILY MISSIONS AND PROGRESSION',
-                'COMPETE WORLDWIDE OR PLAY OFFLINE',
-                'Key Features That Power Your Ideas:',
-                'Key Features:',
-                'Why Choose Whiteboard Pro?',
-                'Who is this for?',
-                'Layers System (The Game Changer):',
-                'How to Play',
-                'Pure Procedural Brainpower',
-                'Master the 3-Star Mastery System',
-                'Game Features',
-                'Minimalist Design:',
-                'High-Speed Gameplay:',
-                'Perspective Mechanics:',
-                'Infinite Challenge:',
-                'Offline Play:'
-            ];
-
-            let text = rawDesc;
-            sectionKeywords.forEach(kw => {
-                text = text.split(kw).join('\n\n### ' + kw + '\n');
-            });
-
-            // Also split common uppercase sections:
-            text = text.replace(/([.!?])\s+([A-Z\s]{8,}[A-Z])\s+([A-Z][a-z])/g, '$1\n\n### $2\n$3');
-
-            // Split bullets
-            text = text.replace(/\s*-\s+([A-Z])/g, '\n• $1');
-
-            const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
-
+            // Clean linebreaks
+            let lines = desc.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
             let html = '';
             let inList = false;
 
             lines.forEach(line => {
-                if (line.startsWith('### ')) {
+                if (line.startsWith('### ') || line.startsWith('## ') || (/^[A-Z0-9\s—–\-_:]{4,40}:?$/.test(line) && !line.includes('.'))) {
                     if (inList) {
                         html += '</ul>';
                         inList = false;
                     }
-                    const heading = line.replace('### ', '').replace(':', '');
-                    html += `<h4 class="details-feature-title">${heading}</h4>`;
+                    const heading = line.replace(/^[#]+\s*/, '').replace(':', '');
+                    html += `<h3 class="details-feature-title">${heading}</h3>`;
                 } else if (line.startsWith('• ') || line.startsWith('- ')) {
                     if (!inList) {
                         html += '<ul class="details-feature-list">';
@@ -573,7 +293,7 @@
         }
 
         function renderAppDetails(app, allData) {
-            const accentColor = app.accent_color || '#10B981';
+            const accentColor = app.accent_color || '#34d399';
             document.documentElement.style.setProperty('--app-accent', accentColor);
             document.documentElement.style.setProperty('--app-accent-glow', hexToRgba(accentColor, 0.4));
 
