@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DroidApks — Brand Logo Redesign Exploration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Sora', sans-serif;
+            background: #060b18;
+            color: #f8fafc;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Subtle cosmic star background */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: 
+                radial-gradient(circle at 50% 20%, rgba(56, 189, 248, 0.08) 0%, transparent 60%),
+                radial-gradient(circle at 80% 80%, rgba(52, 211, 153, 0.05) 0%, transparent 50%),
+                radial-gradient(1.5px 1.5px at 15% 15%, rgba(255,255,255,0.4) 100%, transparent),
+                radial-gradient(1.5px 1.5px at 45% 65%, rgba(255,255,255,0.3) 100%, transparent),
+                radial-gradient(2px 2px at 75% 25%, rgba(56,189,248,0.5) 100%, transparent),
+                radial-gradient(1px 1px at 85% 85%, rgba(255,255,255,0.2) 100%, transparent);
+            background-size: 100% 100%, 100% 100%, 350px 350px, 420px 420px, 500px 500px, 300px 300px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .logo-card {
+            background: rgba(12, 21, 39, 0.7);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+            backdrop-filter: blur(12px);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(56, 189, 248, 0.45);
+            box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.6), 0 0 24px rgba(56, 189, 248, 0.12);
+        }
+
+        .logo-aura {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(56, 189, 248, 0.15) 0%, transparent 70%);
+            opacity: 0;
+            transform: scale(0.6);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+        }
+
+        .logo-card:hover .logo-aura {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .badge-pill {
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            color: #38bdf8;
+        }
+
+        /* Micro animation for rotating rings */
+        @keyframes spinClockwise {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes spinCounter {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.85; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.08); }
+        }
+
+        .spin-slow {
+            animation: spinClockwise 24s linear infinite;
+            transform-origin: center;
+        }
+
+        .spin-counter {
+            animation: spinCounter 18s linear infinite;
+            transform-origin: center;
+        }
+
+        .pulse-core {
+            animation: pulseGlow 3.5s ease-in-out infinite;
+            transform-origin: center;
+        }
+
+        .copy-btn {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: #38bdf8;
+            color: #04101e;
+            border-color: #38bdf8;
+        }
+    </style>
+</head>
+<body class="py-16 px-6 relative">
+
+    <div class="max-w-7xl mx-auto relative z-10">
+
+        <!-- Header -->
+        <header class="text-center mb-16 max-w-3xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full badge-pill text-xs font-mono mb-6">
+                <span class="w-2 h-2 rounded-full bg-[#34d399] animate-pulse"></span>
+                PHASE 2 // BRAND DESIGN EXPLORATION
+            </div>
+            
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-4 text-white">
+                DroidApks Logo Redesign
+            </h1>
+            
+            <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-6 font-normal">
+                Direction: <strong class="text-slate-200">Celestial / Orbital Core</strong> &bull; Palette: <strong class="text-[#38bdf8]">Supernova Cyan</strong> & <strong class="text-[#34d399]">Emerald Accent</strong>.
+                Each variant is engineered for crisp rendering from a 16px favicon up to high-density 4K displays.
+            </p>
+
+            <div class="flex items-center justify-center gap-4 text-xs font-mono text-slate-400">
+                <span>✦ ViewBox: 0 0 100 100</span>
+                <span>✦ Format: Pure Vector SVG</span>
+                <span>✦ Scalable & Self-Contained</span>
+            </div>
+        </header>
+
+        <!-- Variants Grid -->
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+
+            <!-- VARIANT 1: Celestial Gyro-Core -->
+            <article class="logo-card rounded-2xl p-8 flex flex-col justify-between" id="variant-1">
+                <div class="logo-aura"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-xs font-mono text-[#38bdf8] font-semibold">VAR-01 // CELESTIAL GYRO-CORE</span>
+                        <span class="text-[10px] font-mono uppercase bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Orbital Rings</span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-48 h-48 mx-auto my-4 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background Subtle Glow Disc -->
+                            <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(56, 189, 248, 0.12)" stroke-width="1" stroke-dasharray="2 3"/>
+                            
+                            <!-- Primary Orbital Ring (Cyan, Tilted 35deg) -->
+                            <g class="spin-slow">
+                                <ellipse cx="50" cy="50" rx="36" ry="14" fill="none" stroke="#38bdf8" stroke-width="3.2" transform="rotate(-30 50 50)"/>
+                                <circle cx="81" cy="32" r="3.2" fill="#38bdf8"/>
+                            </g>
+
+                            <!-- Counter Orbital Ring (Emerald, Tilted -35deg) -->
+                            <g class="spin-counter">
+                                <ellipse cx="50" cy="50" rx="36" ry="14" fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="48 10" transform="rotate(40 50 50)"/>
+                                <circle cx="20" cy="62" r="2.8" fill="#34d399"/>
+                            </g>
+
+                            <!-- Core Singularity Node -->
+                            <g class="pulse-core">
+                                <circle cx="50" cy="50" r="10" fill="#060b18" stroke="#f8fafc" stroke-width="3"/>
+                                <circle cx="50" cy="50" r="5" fill="#38bdf8"/>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <!-- Meta -->
+                    <h3 class="text-lg font-bold text-white mb-1">Celestial Gyro-Core</h3>
+                    <p class="text-xs font-mono text-slate-400 mb-3">Gyroscopic Orbits & Singularity Pulse</p>
+                    <p class="text-xs text-slate-300 leading-relaxed font-light mb-6">
+                        Two counter-rotating elliptical rings intersecting around an illuminated focal node. Evokes the live spatial observatory where apps orbit like satellites in space.
+                    </p>
+                </div>
+
+                <button onclick="copySvg(1)" class="copy-btn w-full py-2.5 px-4 rounded-lg text-xs font-mono flex items-center justify-center gap-2 text-slate-200">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copy SVG Code
+                </button>
+            </article>
+
+            <!-- VARIANT 2: Orbital Monogram 'D' -->
+            <article class="logo-card rounded-2xl p-8 flex flex-col justify-between" id="variant-2">
+                <div class="logo-aura"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-xs font-mono text-[#38bdf8] font-semibold">VAR-02 // ORBITAL MONOGRAM</span>
+                        <span class="text-[10px] font-mono uppercase bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Brand Monogram</span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-48 h-48 mx-auto my-4 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Precision Vertical Axis (Android Anchor) -->
+                            <rect x="22" y="20" width="6" height="60" rx="3" fill="#f8fafc"/>
+                            
+                            <!-- Sweeping Outer Celestial D Arc -->
+                            <path d="M 28 23 C 74 23, 74 77, 28 77" fill="none" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+                            
+                            <!-- Inner Concentric Orbital Arc -->
+                            <path d="M 28 35 C 58 35, 58 65, 28 65" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-dasharray="32 8"/>
+                            
+                            <!-- Core Singularity Node -->
+                            <circle cx="48" cy="50" r="4.5" fill="#f8fafc" class="pulse-core"/>
+                            <!-- Trajectory Orbital Point -->
+                            <circle cx="70" cy="50" r="3" fill="#38bdf8"/>
+                        </svg>
+                    </div>
+
+                    <!-- Meta -->
+                    <h3 class="text-lg font-bold text-white mb-1">Orbital Monogram D</h3>
+                    <p class="text-xs font-mono text-slate-400 mb-3">Architectural 'D' with Converging Orbits</p>
+                    <p class="text-xs text-slate-300 leading-relaxed font-light mb-6">
+                        Sculpts the letter 'D' (DroidApks) from a solid vertical engineering pillar and sweeping orbital arcs. Highly identifiable as an app icon and favicon.
+                    </p>
+                </div>
+
+                <button onclick="copySvg(2)" class="copy-btn w-full py-2.5 px-4 rounded-lg text-xs font-mono flex items-center justify-center gap-2 text-slate-200">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copy SVG Code
+                </button>
+            </article>
+
+            <!-- VARIANT 3: Pulsar Horizon & Code Kernel -->
+            <article class="logo-card rounded-2xl p-8 flex flex-col justify-between" id="variant-3">
+                <div class="logo-aura"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-xs font-mono text-[#38bdf8] font-semibold">VAR-03 // PULSAR HORIZON</span>
+                        <span class="text-[10px] font-mono uppercase bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Code + Cosmos</span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-48 h-48 mx-auto my-4 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Segmented Event Horizon Outer Ring -->
+                            <circle cx="50" cy="50" r="38" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="24 8" stroke-linecap="round" class="spin-slow"/>
+                            
+                            <!-- Telemetry Ticks -->
+                            <line x1="50" y1="6" x2="50" y2="12" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="50" y1="88" x2="50" y2="94" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="6" y1="50" x2="12" y2="50" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="88" y1="50" x2="94" y2="50" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                            
+                            <!-- Inner Radiant Disc -->
+                            <circle cx="50" cy="50" r="26" fill="#0c1527" stroke="#34d399" stroke-width="2.5"/>
+                            
+                            <!-- Precision Code Brackets & Slash in Negative Space -->
+                            <!-- < -->
+                            <path d="M 43 42 L 37 50 L 43 58" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- / -->
+                            <line x1="48" y1="59" x2="52" y2="41" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+                            <!-- > -->
+                            <path d="M 57 42 L 63 50 L 57 58" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+
+                    <!-- Meta -->
+                    <h3 class="text-lg font-bold text-white mb-1">Pulsar Horizon</h3>
+                    <p class="text-xs font-mono text-slate-400 mb-3">Astronomical Horizon & Embedded Code Kernel</p>
+                    <p class="text-xs text-slate-300 leading-relaxed font-light mb-6">
+                        Combines the telemetry ticks of a space telescope with a glowing central chamber containing the `< / >` code syntax. Merges software engineering with celestial navigation.
+                    </p>
+                </div>
+
+                <button onclick="copySvg(3)" class="copy-btn w-full py-2.5 px-4 rounded-lg text-xs font-mono flex items-center justify-center gap-2 text-slate-200">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copy SVG Code
+                </button>
+            </article>
+
+            <!-- VARIANT 4: Dual-Orbit Infinity Node -->
+            <article class="logo-card rounded-2xl p-8 flex flex-col justify-between" id="variant-4">
+                <div class="logo-aura"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-xs font-mono text-[#38bdf8] font-semibold">VAR-04 // DUAL INFINITY ORBIT</span>
+                        <span class="text-[10px] font-mono uppercase bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Kinetic Flow</span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-48 h-48 mx-auto my-4 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Infinity Lemniscate Trajectory -->
+                            <path d="M 28 50 C 28 32, 45 32, 50 50 C 55 68, 72 68, 72 50 C 72 32, 55 32, 50 50 C 45 68, 28 68, 28 50 Z" 
+                                  fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            
+                            <!-- Left Harmonic Node (Productivity / Tools) -->
+                            <circle cx="34" cy="50" r="7" fill="#060b18" stroke="#f8fafc" stroke-width="2.5"/>
+                            <circle cx="34" cy="50" r="3.5" fill="#38bdf8"/>
+
+                            <!-- Right Harmonic Node (Games / Entertainment) -->
+                            <circle cx="66" cy="50" r="7" fill="#060b18" stroke="#34d399" stroke-width="2.5"/>
+                            <circle cx="66" cy="50" r="3.5" fill="#34d399"/>
+
+                            <!-- Central Energy Crossover Point -->
+                            <circle cx="50" cy="50" r="2.5" fill="#f8fafc"/>
+                        </svg>
+                    </div>
+
+                    <!-- Meta -->
+                    <h3 class="text-lg font-bold text-white mb-1">Dual Infinity Orbit</h3>
+                    <p class="text-xs font-mono text-slate-400 mb-3">Harmonic Binary Planetary Systems</p>
+                    <p class="text-xs text-slate-300 leading-relaxed font-light mb-6">
+                        A continuous, kinetic infinity loop orbiting two distinct planetary bodies, representing the dual pillars of DroidApks: Utility Tools on the left, Arcade Games on the right.
+                    </p>
+                </div>
+
+                <button onclick="copySvg(4)" class="copy-btn w-full py-2.5 px-4 rounded-lg text-xs font-mono flex items-center justify-center gap-2 text-slate-200">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copy SVG Code
+                </button>
+            </article>
+
+            <!-- VARIANT 5: Quantum Hex-Core -->
+            <article class="logo-card rounded-2xl p-8 flex flex-col justify-between" id="variant-5">
+                <div class="logo-aura"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-xs font-mono text-[#38bdf8] font-semibold">VAR-05 // QUANTUM HEX-CORE</span>
+                        <span class="text-[10px] font-mono uppercase bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Native Matrix</span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-48 h-48 mx-auto my-4 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer Precision Hexagon Frame -->
+                            <polygon points="50,15 80,32 80,68 50,85 20,68 20,32" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>
+                            
+                            <!-- Tri-Axial Convergent Struts -->
+                            <line x1="50" y1="15" x2="50" y2="40" stroke="rgba(56, 189, 248, 0.4)" stroke-width="2"/>
+                            <line x1="80" y1="68" x2="58" y2="55" stroke="rgba(56, 189, 248, 0.4)" stroke-width="2"/>
+                            <line x1="20" y1="68" x2="42" y2="55" stroke="rgba(56, 189, 248, 0.4)" stroke-width="2"/>
+
+                            <!-- Inner Floating Isometric Core -->
+                            <polygon points="50,38 64,46 64,62 50,70 36,62 36,46" fill="#0c1527" stroke="#34d399" stroke-width="2.5" stroke-linejoin="round"/>
+                            
+                            <!-- Central Luminous Singularity -->
+                            <circle cx="50" cy="54" r="4" fill="#f8fafc" class="pulse-core"/>
+
+                            <!-- 3 Vertex Satellite Beacons -->
+                            <circle cx="50" cy="15" r="2.5" fill="#f8fafc"/>
+                            <circle cx="80" cy="68" r="2.5" fill="#38bdf8"/>
+                            <circle cx="20" cy="68" r="2.5" fill="#34d399"/>
+                        </svg>
+                    </div>
+
+                    <!-- Meta -->
+                    <h3 class="text-lg font-bold text-white mb-1">Quantum Hex-Core</h3>
+                    <p class="text-xs font-mono text-slate-400 mb-3">Isometric Star Foundry & Compiler Nexus</p>
+                    <p class="text-xs text-slate-300 leading-relaxed font-light mb-6">
+                        An isometric hexagonal constellation frame enclosing an illuminated core node. Symbolizes low-level compilation, C++ NDK performance, and architectural stability.
+                    </p>
+                </div>
+
+                <button onclick="copySvg(5)" class="copy-btn w-full py-2.5 px-4 rounded-lg text-xs font-mono flex items-center justify-center gap-2 text-slate-200">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copy SVG Code
+                </button>
+            </article>
+
+            <!-- VARIANT 6: Solar Flare Eclipse -->
+            <article class="logo-card rounded-2xl p-8 flex flex-col justify-between" id="variant-6">
+                <div class="logo-aura"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-xs font-mono text-[#38bdf8] font-semibold">VAR-06 // SOLAR FLARE ECLIPSE</span>
+                        <span class="text-[10px] font-mono uppercase bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Minimalist Void</span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-48 h-48 mx-auto my-4 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <mask id="eclipseMask">
+                                    <rect width="100" height="100" fill="white"/>
+                                    <!-- Negative space subtraction circle -->
+                                    <circle cx="58" cy="44" r="26" fill="black"/>
+                                </mask>
+                            </defs>
+                            
+                            <!-- Primary Eclipse Crescent Body -->
+                            <circle cx="48" cy="52" r="30" fill="#38bdf8" mask="url(#eclipseMask)"/>
+
+                            <!-- Inner Core Filament -->
+                            <path d="M 38 68 C 28 58, 28 42, 38 32" fill="none" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+
+                            <!-- Detached Gravitational Satellite Point -->
+                            <circle cx="68" cy="34" r="4.5" fill="#34d399" class="pulse-core"/>
+
+                            <!-- Subtle Orbit Trajectory Dot Track -->
+                            <circle cx="50" cy="50" r="38" fill="none" stroke="rgba(52, 211, 153, 0.25)" stroke-width="1.5" stroke-dasharray="2 4"/>
+                        </svg>
+                    </div>
+
+                    <!-- Meta -->
+                    <h3 class="text-lg font-bold text-white mb-1">Solar Flare Eclipse</h3>
+                    <p class="text-xs font-mono text-slate-400 mb-3">Sculpted Negative Space Eclipse & Moon</p>
+                    <p class="text-xs text-slate-300 leading-relaxed font-light mb-6">
+                        An ultra-refined minimalist mark utilizing negative space subtraction. A glowing crescent planetary body cradles an orbiting emerald beacon in harmonic equilibrium.
+                    </p>
+                </div>
+
+                <button onclick="copySvg(6)" class="copy-btn w-full py-2.5 px-4 rounded-lg text-xs font-mono flex items-center justify-center gap-2 text-slate-200">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copy SVG Code
+                </button>
+            </article>
+
+        </main>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="fixed bottom-8 right-8 bg-[#38bdf8] text-[#04101e] px-5 py-3 rounded-xl font-mono text-xs font-bold shadow-2xl opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4">
+            SVG code copied to clipboard!
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center border-t border-slate-800/80 pt-10 text-xs font-mono text-slate-500">
+            <p>DroidApks Observatory &bull; Built with Logo Generator &bull; 2026</p>
+        </footer>
+
+    </div>
+
+    <!-- Hidden Raw SVG repository for one-click copy -->
+    <script>
+        const svgs = {
+            1: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(56, 189, 248, 0.12)" stroke-width="1" stroke-dasharray="2 3"/>
+  <ellipse cx="50" cy="50" rx="36" ry="14" fill="none" stroke="#38bdf8" stroke-width="3.2" transform="rotate(-30 50 50)"/>
+  <circle cx="81" cy="32" r="3.2" fill="#38bdf8"/>
+  <ellipse cx="50" cy="50" rx="36" ry="14" fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="48 10" transform="rotate(40 50 50)"/>
+  <circle cx="20" cy="62" r="2.8" fill="#34d399"/>
+  <circle cx="50" cy="50" r="10" fill="#060b18" stroke="#f8fafc" stroke-width="3"/>
+  <circle cx="50" cy="50" r="5" fill="#38bdf8"/>
+</svg>`,
+            2: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <rect x="22" y="20" width="6" height="60" rx="3" fill="#f8fafc"/>
+  <path d="M 28 23 C 74 23, 74 77, 28 77" fill="none" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 28 35 C 58 35, 58 65, 28 65" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-dasharray="32 8"/>
+  <circle cx="48" cy="50" r="4.5" fill="#f8fafc"/>
+  <circle cx="70" cy="50" r="3" fill="#38bdf8"/>
+</svg>`,
+            3: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="38" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="24 8" stroke-linecap="round"/>
+  <line x1="50" y1="6" x2="50" y2="12" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="88" x2="50" y2="94" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="6" y1="50" x2="12" y2="50" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="88" y1="50" x2="94" y2="50" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="50" cy="50" r="26" fill="#0c1527" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M 43 42 L 37 50 L 43 58" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="48" y1="59" x2="52" y2="41" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 57 42 L 63 50 L 57 58" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>`,
+            4: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 28 50 C 28 32, 45 32, 50 50 C 55 68, 72 68, 72 50 C 72 32, 55 32, 50 50 C 45 68, 28 68, 28 50 Z" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34" cy="50" r="7" fill="#060b18" stroke="#f8fafc" stroke-width="2.5"/>
+  <circle cx="34" cy="50" r="3.5" fill="#38bdf8"/>
+  <circle cx="66" cy="50" r="7" fill="#060b18" stroke="#34d399" stroke-width="2.5"/>
+  <circle cx="66" cy="50" r="3.5" fill="#34d399"/>
+  <circle cx="50" cy="50" r="2.5" fill="#f8fafc"/>
+</svg>`,
+            5: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="50,15 80,32 80,68 50,85 20,68 20,32" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="50" y1="15" x2="50" y2="40" stroke="rgba(56, 189, 248, 0.4)" stroke-width="2"/>
+  <line x1="80" y1="68" x2="58" y2="55" stroke="rgba(56, 189, 248, 0.4)" stroke-width="2"/>
+  <line x1="20" y1="68" x2="42" y2="55" stroke="rgba(56, 189, 248, 0.4)" stroke-width="2"/>
+  <polygon points="50,38 64,46 64,62 50,70 36,62 36,46" fill="#0c1527" stroke="#34d399" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="54" r="4" fill="#f8fafc"/>
+  <circle cx="50" cy="15" r="2.5" fill="#f8fafc"/>
+  <circle cx="80" cy="68" r="2.5" fill="#38bdf8"/>
+  <circle cx="20" cy="68" r="2.5" fill="#34d399"/>
+</svg>`,
+            6: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="eclipseMask">
+      <rect width="100" height="100" fill="white"/>
+      <circle cx="58" cy="44" r="26" fill="black"/>
+    </mask>
+  </defs>
+  <circle cx="48" cy="52" r="30" fill="#38bdf8" mask="url(#eclipseMask)"/>
+  <path d="M 38 68 C 28 58, 28 42, 38 32" fill="none" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="68" cy="34" r="4.5" fill="#34d399"/>
+  <circle cx="50" cy="50" r="38" fill="none" stroke="rgba(52, 211, 153, 0.25)" stroke-width="1.5" stroke-dasharray="2 4"/>
+</svg>`
+        };
+
+        function copySvg(id) {
+            navigator.clipboard.writeText(svgs[id]).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                toast.classList.add('opacity-100', 'translate-y-0');
+                setTimeout(() => {
+                    toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                }, 2400);
+            });
+        }
+    </script>
+</body>
+</html>
