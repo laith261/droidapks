@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-17T13:54:30.000Z",
+  "title": "Design System: DroidApks",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Supernova Cyan",
+        "canonical": "#38bdf8",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#0369a1", "#0284c7", "#0ea5e9", "#38bdf8", "#7dd3fc", "#e0f2fe"]
+      },
+      "accent-emerald": {
+        "role": "secondary",
+        "displayName": "Pulsar Emerald",
+        "canonical": "#34d399",
+        "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#047857", "#10b981", "#34d399", "#6ee7b7", "#d1fae5"]
+      },
+      "neutral-void": {
+        "role": "neutral",
+        "displayName": "Cosmic Void",
+        "canonical": "#060813",
+        "tonalRamp": ["#03050a", "#060813", "#0b1122", "#111a33", "#1e293b", "#334155", "#475569", "#64748b"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline and prominent focal text." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings and modal titles." },
+      "title": { "displayName": "Title", "purpose": "Application names and card headers." },
+      "body": { "displayName": "Body", "purpose": "Descriptions and editorial copy." },
+      "label": { "displayName": "Label", "purpose": "Telemetry readouts and metadata badges." }
+    },
+    "shadows": [
+      { "name": "shadow-card", "value": "0 12px 28px -6px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08)", "purpose": "Standard resting card elevation." },
+      { "name": "shadow-elevated", "value": "0 24px 48px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(147, 197, 253, 0.22)", "purpose": "Modal, drawer, and 3D viewport depth." }
+    ],
+    "motion": [
+      { "name": "transition-smooth", "value": "0.25s cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Tactile hover and interactive lift timing." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Used for main conversion CTA and primary actions.",
+      "html": "<button class=\"ds-btn-primary\">Explore Fleet (11 Apps)</button>",
+      "css": ".ds-btn-primary { background: #38bdf8; color: #04101e; padding: 13px 26px; font-weight: 700; border-radius: 8px; border: none; font-family: 'Sora', sans-serif; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.5); transition: all 0.25s ease; } .ds-btn-primary:hover { background: #7dd3fc; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.65); }"
+    },
+    {
+      "name": "Google Play CTA Button",
+      "kind": "button",
+      "refersTo": "button-play-store",
+      "description": "High-contrast emerald button linking to official Google Play downloads.",
+      "html": "<button class=\"ds-btn-play\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"currentColor\"><path d=\"M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z\"/></svg> Download on Google Play</button>",
+      "css": ".ds-btn-play { display: inline-flex; align-items: center; gap: 10px; background: #34d399; color: #04140d; padding: 12px 24px; font-weight: 700; border-radius: 8px; border: 1px solid #34d399; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.5); transition: all 0.25s ease; } .ds-btn-play:hover { background: #6ee7b7; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.65); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Celestial Hangar & Star Foundry",
+    "overview": "DroidApks is an interstellar indie studio and observatory where published native Android releases exist as active orbital probes in deep celestial space. It discards the flat, generic template of icon-and-card grids in favor of an architectural, telemetry-driven flight deck that pairs 3D spatial orbit visualization with rigorous typographic clarity and frictionless store downloads.",
+    "keyCharacteristics": [
+      "Deep obsidian void grounds with organic celestial depth, avoiding artificial grid-line wallpaper.",
+      "Surgical typography pairing: geometric, confident Sora display alongside human-centered Spline Sans and calibrated JetBrains Mono telemetry.",
+      "Tactile flight-deck componentry with subtle refractive perimeter borders (1px) and directional elevation shadows, rejecting zero-offset chromatic glow halos.",
+      "Direct-to-store, frictionless app inspection: every release is one click away from real specs and Google Play installation."
+    ],
+    "rules": [
+      {
+        "name": "The Pure Light Rule",
+        "body": "Text emphasis comes strictly from typographic weight, scale, or high-contrast solid color. Gradient text (background-clip: text) is prohibited across all surfaces.",
+        "section": "colors"
+      },
+      {
+        "name": "The Natural Elevation Rule",
+        "body": "Surfaces achieve depth through directional ambient offset shadows and subtle 1px refractive borders. Zero-offset chromatic halo glow shadows are prohibited.",
+        "section": "elevation"
+      },
+      {
+        "name": "The No-Kicker Rule",
+        "body": "Section headings speak for themselves. Eyebrow chips, tracked uppercase kickers above headlines, and decorative pills preceding titles are prohibited.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do maintain a minimum contrast ratio of 4.5:1 on all text, including placeholders and telemetry labels.",
+      "Do preserve 1-click navigation to official Google Play store links and detailed specification routes.",
+      "Do use authentic SVG icons with consistent 2px stroke or solid geometry.",
+      "Do style browser surfaces (text selection, scrollbars, focus rings) to match the celestial palette."
+    ],
+    "donts": [
+      "Don't use gradient text anywhere on headings, metrics, or cards.",
+      "Don't apply zero-offset colored blur halos or neon drop shadows to dark containers.",
+      "Don't insert uppercase kicker tags or floating eyebrow chips above headlines.",
+      "Don't use generic default typefaces (Inter, Roboto, Plus Jakarta Sans, Syne).",
+      "Don't apply thick colored single-edge border stripes (top or side borders > 1px) to cards or modals."
+    ]
+  }
+}
