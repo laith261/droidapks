@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;600;700;800&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Celestial Foundry Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=celestial-3.0">
+    <link rel="stylesheet" href="css/style.css?v=celestial-3.6">
 </head>
 
 <body>
@@ -35,7 +35,6 @@
                     <li><a href="#spatial-orbit">Observatory</a></li>
                     <li><a href="#apps-catalog">Orbital Fleet</a></li>
                     <li><a href="#engineering">Engineering Core</a></li>
-                    <li><a href="#contact">Studio Uplink</a></li>
                 </ul>
             </nav>
 
@@ -97,25 +96,6 @@
             <!-- WebGL Three.js Celestial Viewport -->
             <div class="galaxy-viewport" id="galaxy-viewport">
                 <div id="galaxy-canvas-container"></div>
-
-                <!-- Tactical Flight-Deck HUD Spotlight Overlay -->
-                <div class="galaxy-telemetry-overlay" id="galaxy-telemetry-overlay">
-                    <div class="telemetry-probe-info">
-                        <img src="assets/images/apps/Flying%20Bird.png" alt="Flying Bird" class="telemetry-probe-icon" id="telemetry-probe-icon">
-                        <div class="telemetry-probe-texts">
-                            <span class="telemetry-probe-label" id="telemetry-probe-label">SECTOR // ARCADE PROBE</span>
-                            <span class="telemetry-probe-title" id="telemetry-probe-title">Flying Bird</span>
-                        </div>
-                    </div>
-                    <div class="telemetry-probe-actions">
-                        <a href="details.html?app=Flying%20Bird" class="btn-telemetry-inspect" id="telemetry-probe-inspect">Inspect Specs</a>
-                        <a href="https://play.google.com/store/apps/details?id=com.droidapks.flayingbird&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" id="telemetry-probe-play" title="Play Store">
-                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -164,11 +144,7 @@
                         </div>
                         <div class="app-card-actions">
                             <a href="details.html?app=Flying%20Bird" class="btn-inspect-drawer" data-app-name="Flying Bird">Inspect Specs</a>
-                            <a href="https://play.google.com/store/apps/details?id=com.droidapks.flayingbird&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
-                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
-                                </svg>
-                            </a>
+                            <span class="card-coming-soon">Coming Soon</span>
                         </div>
                     </article>
 
@@ -304,22 +280,22 @@
                         </div>
                     </article>
 
-                    <!-- App 6: Whiteboard Pro -->
+                    <!-- App 6: Paintra -->
                     <article class="spatial-app-card" data-category="Productivity & Art">
                         <div>
                             <div class="app-card-topbar">
                                 <span class="app-card-badge">PRB-06 // VECTOR LAB</span>
-                                <span>STYLUS PRESSURE</span>
+                                <span>CREATE OFFLINE</span>
                             </div>
                             <div class="app-card-header">
-                                <img src="assets/images/apps/Whiteboard%20Pro.jpg" alt="Whiteboard Pro" class="app-card-icon-box">
+                                <img src="assets/images/apps/Paintra.jpg" alt="Paintra" class="app-card-icon-box">
                                 <div class="app-card-headings">
                                     <span class="app-card-category">Productivity & Art</span>
-                                    <h3 class="app-card-title">Whiteboard Pro</h3>
+                                    <h3 class="app-card-title">Paintra</h3>
                                 </div>
                             </div>
                             <p class="app-card-body">
-                                Digital canvas for teachers, students, and engineers. Draw ideas with vector shapes, multi-layer canvas support, and stylus pressure sensitivity.
+                                Social drawing studio for creators. Sketch with brushes, shapes, and layers, then share your art, follow other artists, and remix public designs.
                             </p>
                             <div class="app-card-tags">
                                 <span class="card-tag">Kotlin</span>
@@ -328,7 +304,7 @@
                             </div>
                         </div>
                         <div class="app-card-actions">
-                            <a href="details.html?app=Whiteboard%20Pro" class="btn-inspect-drawer" data-app-name="Whiteboard Pro">Inspect Specs</a>
+                            <a href="details.html?app=Paintra" class="btn-inspect-drawer" data-app-name="Paintra">Inspect Specs</a>
                             <a href="https://play.google.com/store/apps/details?id=com.joory.whiteboardapp&hl=en_US" target="_blank" rel="noopener noreferrer" class="btn-card-playstore" title="Play Store">
                                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
@@ -597,63 +573,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- Studio Direct Uplink (Contact) -->
-        <section id="contact" class="comms-section">
-            <div class="comms-container">
-                <div class="comms-info-pane">
-                    <h2 class="section-h2">Studio Inquiries & Direct Uplink</h2>
-                    <p class="section-desc" style="margin-bottom: 28px;">
-                        Submit feedback, report a technical issue, or propose an application collaboration directly with DroidApks engineers.
-                    </p>
-
-                    <div class="comms-channels-list">
-                        <div class="comms-channel-item">
-                            <div class="channel-icon-frame">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                                </svg>
-                            </div>
-                            <div class="channel-texts">
-                                <span class="channel-label">EMAIL SUPPORT</span>
-                                <a href="mailto:support@droidapks.com" class="channel-link">support@droidapks.com</a>
-                            </div>
-                        </div>
-
-                        <div class="comms-channel-item">
-                            <div class="channel-icon-frame" style="background: rgba(167, 139, 250, 0.1); border-color: rgba(167, 139, 250, 0.35); color: var(--accent-violet);">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                                    <path d="M17.523 15.3l-3.327-3.3 3.327-3.3 3.827 2.21a2.174 2.174 0 0 1 0 3.778zM2 3.197C2 2.028 3.262 1.3 4.28 1.887l11.472 6.623-3.665 3.633L2 3.197zm0 17.606l10.087-9.003 3.665 3.633L4.28 22.056C3.262 22.643 2 21.915 2 20.803zM13.23 12l-1.143-1.13 1.143-1.13L15.35 12z"/>
-                                </svg>
-                            </div>
-                            <div class="channel-texts">
-                                <span class="channel-label">PLAY STORE PROFILE</span>
-                                <a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer" class="channel-link">DroidApks Developer Page</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Uplink Form -->
-                <div class="comms-card-form">
-                    <form id="studio-comms-form">
-                        <div class="form-group">
-                            <label class="form-label" for="comms-name">Your Name</label>
-                            <input type="text" id="comms-name" class="form-input" placeholder="e.g. Liam Taylor" required>
-                        </div>
-                        <div class="form-group">
-                            <label class="form-label" for="comms-email">Email Address</label>
-                            <input type="email" id="comms-email" class="form-input" placeholder="you@domain.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label class="form-label" for="comms-message">Message</label>
-                            <textarea id="comms-message" class="form-input" placeholder="Tell us about your project or inquiry..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn-comms-send">Transmit Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- App Inspection Drawer (Modal) -->
@@ -670,7 +589,7 @@
                 </div>
             </div>
 
-            <p id="drawer-app-desc" style="font-size: 1rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 24px;"></p>
+            <div id="drawer-app-desc" style="margin-bottom: 24px;"></div>
 
             <!-- Real in-app screenshot gallery -->
             <div style="margin-bottom: 28px;">
@@ -711,7 +630,6 @@
                         <li><a href="#spatial-orbit">Observatory</a></li>
                         <li><a href="#apps-catalog">Orbital Fleet</a></li>
                         <li><a href="#engineering">Engineering Core</a></li>
-                        <li><a href="#contact">Studio Uplink</a></li>
                     </ul>
                 </div>
 
@@ -720,17 +638,16 @@
                     <ul class="footer-nav">
                         <li><a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
                         <li><a href="https://www.linkedin.com/company/droid-apks" target="_blank" rel="noopener noreferrer">LinkedIn Official</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Use</a></li>
                         <li><a href="app-ads.txt" target="_blank">app-ads.txt Verification</a></li>
-                        <li><a href="mailto:support@droidapks.com">support@droidapks.com</a></li>
+                        <li><a href="mailto:laith261@gmail.com">laith261@gmail.com</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <p>&copy; 2026 DroidApks. All rights reserved.</p>
-                <div class="footer-badge-compliance">
-                    <span>✦ 100% Native Android Architecture & Compliant Publisher</span>
-                </div>
             </div>
         </div>
     </footer>
@@ -740,7 +657,7 @@
     <!-- 3D Celestial Galaxy Engine -->
     <script src="js/galaxy3d.js?v=logo-core-2.1"></script>
     <!-- Core Application Logic -->
-    <script src="js/app.js?v=2.1"></script>
+    <script src="js/app.js?v=celestial-3.6"></script>
 </body>
 
 </html>

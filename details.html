@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;600;700;800&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Celestial Foundry Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=celestial-3.0">
+    <link rel="stylesheet" href="css/style.css?v=celestial-3.6">
 </head>
 
 <body>
@@ -73,26 +73,6 @@
                                     All Releases
                                 </a>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- Technical Specifications Bar -->
-                    <div class="details-specs-bar" id="app-specs-bar">
-                        <div class="spec-item">
-                            <span class="spec-label">Package Identifier</span>
-                            <span class="spec-val spec-value" id="spec-package-id">-</span>
-                        </div>
-                        <div class="spec-item">
-                            <span class="spec-label">Architecture</span>
-                            <span class="spec-val spec-value">100% Native Architecture</span>
-                        </div>
-                        <div class="spec-item">
-                            <span class="spec-label">Offline Capability</span>
-                            <span class="spec-val spec-value">Fully Offline Playable</span>
-                        </div>
-                        <div class="spec-item">
-                            <span class="spec-label">Verification</span>
-                            <span class="spec-val spec-value">Google Play Verified</span>
                         </div>
                     </div>
 
@@ -165,7 +145,6 @@
                         <li><a href="index.html#spatial-orbit">Observatory</a></li>
                         <li><a href="index.html#apps-catalog">Orbital Fleet</a></li>
                         <li><a href="index.html#engineering">Engineering Core</a></li>
-                        <li><a href="index.html#contact">Studio Uplink</a></li>
                     </ul>
                 </div>
 
@@ -174,23 +153,22 @@
                     <ul class="footer-nav">
                         <li><a href="https://play.google.com/store/apps/dev?id=7165275194190215180" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
                         <li><a href="https://www.linkedin.com/company/droid-apks" target="_blank" rel="noopener noreferrer">LinkedIn Official</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Use</a></li>
                         <li><a href="app-ads.txt" target="_blank">app-ads.txt Verification</a></li>
-                        <li><a href="mailto:support@droidapks.com">support@droidapks.com</a></li>
+                        <li><a href="mailto:laith261@gmail.com">laith261@gmail.com</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <p>&copy; 2026 DroidApks. All rights reserved.</p>
-                <div class="footer-badge-compliance">
-                    <span>✦ 100% Native Android Architecture & Compliant Publisher</span>
-                </div>
             </div>
         </div>
     </footer>
 
     <!-- Core Application Logic -->
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=celestial-3.6"></script>
 
     <!-- Application Spec Logic -->
     <script>
@@ -210,7 +188,8 @@
                 })
                 .then(data => {
                     let matchedApp = null;
-                    const cleanQuery = appQuery.trim().toLowerCase();
+                    // Whiteboard Pro was renamed; keep its old links working
+                    const cleanQuery = appQuery.trim().toLowerCase().replace(/^whiteboard pro$/, 'paintra');
 
                     // Search keys
                     for (const key of Object.keys(data)) {
@@ -256,42 +235,6 @@
             return hex;
         }
 
-        function formatDescriptionHTML(desc) {
-            if (!desc) return '';
-
-            // Clean linebreaks
-            let lines = desc.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
-            let html = '';
-            let inList = false;
-
-            lines.forEach(line => {
-                if (line.startsWith('### ') || line.startsWith('## ') || (/^[A-Z0-9\s—–\-_:]{4,40}:?$/.test(line) && !line.includes('.'))) {
-                    if (inList) {
-                        html += '</ul>';
-                        inList = false;
-                    }
-                    const heading = line.replace(/^[#]+\s*/, '').replace(':', '');
-                    html += `<h3 class="details-feature-title">${heading}</h3>`;
-                } else if (line.startsWith('• ') || line.startsWith('- ')) {
-                    if (!inList) {
-                        html += '<ul class="details-feature-list">';
-                        inList = true;
-                    }
-                    const itemText = line.replace(/^[•\-]\s*/, '');
-                    html += `<li>${itemText}</li>`;
-                } else {
-                    if (inList) {
-                        html += '</ul>';
-                        inList = false;
-                    }
-                    html += `<p class="details-lead-para">${line}</p>`;
-                }
-            });
-
-            if (inList) html += '</ul>';
-            return html;
-        }
-
         function renderAppDetails(app, allData) {
             const accentColor = app.accent_color || '#34d399';
             document.documentElement.style.setProperty('--app-accent', accentColor);
@@ -299,25 +242,12 @@
 
             document.title = `${app.title} | DroidApks`;
             const metaDesc = document.querySelector('meta[name="description"]');
-            if (metaDesc) metaDesc.setAttribute('content', app.description.substring(0, 160));
+            if (metaDesc) metaDesc.setAttribute('content', app.description.replace(/^#+\s*/gm, '').replace(/\s+/g, ' ').substring(0, 160));
 
             document.getElementById('app-icon').src = app.icon;
             document.getElementById('app-icon').alt = `${app.title} Icon`;
             document.getElementById('app-title').textContent = app.title;
-            document.getElementById('app-play-link').href = app.play_url;
-
-            // Package ID extraction
-            const packageIdEl = document.getElementById('spec-package-id');
-            if (packageIdEl) {
-                if (app.id) {
-                    packageIdEl.textContent = app.id;
-                } else if (app.play_url) {
-                    const match = app.play_url.match(/id=([^&]+)/);
-                    packageIdEl.textContent = match ? match[1] : 'Native Android Build';
-                } else {
-                    packageIdEl.textContent = 'Native Android Build';
-                }
-            }
+            setPlayLink(document.getElementById('app-play-link'), app);
 
             // Description rendering with structured formatting
             const descContainer = document.getElementById('app-desc-container');
